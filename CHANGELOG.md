@@ -49,13 +49,23 @@ accélérerait la dérive au lieu de la réduire. `llms.txt` ne recopie rien, il
   la cible externe est dite en clair au lieu d'être un lien. Le vérificateur passe de « 1 problème »
   à « dépôt cohérent ».
 
-### Constaté — non corrigé, hors périmètre (à arbitrer)
+### Arbitré — trois corrections de vérité (2026-12-09, décisions de Michel)
 
-- `README.md` § « Identifiants pérennes » annonce que le **DOI de concept** résout vers la 1.1.0 ;
-  mesuré le 2026-12-09, il résout vers la **1.2.1** (`10.5281/zenodo.23869556`, 2026-11-01).
-  Non modifié : ce tableau commande des citations publiées, la correction se décide, elle ne
-  s'improvise pas dans une passe de liens.
-- `SYNTHESE_MTTV_FLP.txt` n'est plus synchronisé avec le `.md` (cause du refus ci-dessus).
+Les trois points laissés ouverts par la passe de liens ne sont plus des constats : ils sont traités.
+
+- **DOI de concept** — `README.md` § « Identifiants pérennes » annonçait une résolution vers la
+  1.1.0. Mesure du 2026-12-09 : `10.5281/zenodo.20830060` résout vers la **1.2.1**
+  (`10.5281/zenodo.23869556`, 2026-11-01). Le tableau porte désormais la résolution mesurée et la
+  date de revérification ; la ligne « version 1.1.0 » reste, elle est exacte.
+- **Hugging Face `mttv-graine-neutral-v13`** — lien **conservé**, marqué **non public /
+  indisponible** (401 ; l'API `models?author=girard444` ne liste **aucun** modèle sous ce compte au
+  2026-12-09) dans `SYNTHESE_MTTV_FLP.md`, `ADRESSES.md` § 4 et, annoté, dans le `.txt`.
+- **`SYNTHESE_MTTV_FLP.txt` déprécié, non supprimé** — avertissement en tête du fichier : la source
+  de vérité est `SYNTHESE_MTTV_FLP.md`, le `.txt` reste en place pour ne pas casser d'éventuels
+  liens existants. Le seul lien interne qui le visait (`docs/note_signature_ancrage.md`) renvoie
+  désormais au `.md`. Fusionner les deux fichiers aurait été plus propre ; le choix retenu est celui
+  qui ne casse rien.
+- `MANIFESTE_FICHIERS.sha256` régénéré ; `python tools/verifier_depot.py` reste « dépôt cohérent ».
 
 ### Modifié — licences : le noyau passe en Apache-2.0, les textes restent en CC-BY-SA
 

@@ -116,7 +116,7 @@ Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies.
 | HF — Space handshake | `https://huggingface.co/spaces/girard444/mttv-mycelial-handshake` | 200 | démonstrateur statique |
 | HF — dataset graine neutre v10 | `https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10` | 200 | |
 | HF — dataset runs du quorum | `https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs` | 200 | |
-| HF — « modèle graines v13 » | `https://huggingface.co/girard444/mttv-graine-neutral-v13` | **401** | cité par `SYNTHESE_MTTV_FLP.md` § 1 ; l'API (`models?author=girard444`) ne renvoie **aucun** modèle public sous ce compte. Lien à corriger ou privé assumé |
+| HF — « modèle graines v13 » | `https://huggingface.co/girard444/mttv-graine-neutral-v13` | **401** | **non public / indisponible** (modèle privé, supprimé ou jamais publié) ; l'API `models?author=girard444` ne renvoie aucun modèle sous ce compte au 2026-12-09. Cité par `SYNTHESE_MTTV_FLP.md` § 1, marqué là-bas comme non téléchargeable |
 | Zenodo — concept | `https://doi.org/10.5281/zenodo.20830060` | 200 | résout vers la **1.2.1** (`23869556`, 2026-11-01) |
 | Zenodo — version 1.2.1 | `https://doi.org/10.5281/zenodo.23869556` | 200 | noyau exécutable, invariants consolidés |
 | Zenodo — version 1.1.0 | `https://doi.org/10.5281/zenodo.23671596` | 200 | état cité par `README.md` et `CITATION.cff` |

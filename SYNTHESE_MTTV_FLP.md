@@ -11,7 +11,7 @@
 
 ### Hugging Face
 - **Dataset principal** : https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10
-- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13 — ⚠️ **401** au contrôle du 2026-12-09 : aucun modèle public sous ce compte (`api/models?author=girard444` vide). Lien à corriger ou privé assumé ; voir `ADRESSES.md` § 4.
+- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13 — ⚠️ **NON PUBLIC / INDISPONIBLE** : la requête renvoie **401** et l'API (`models?author=girard444`) ne liste aucun modèle sous ce compte au 2026-12-09. Le nom est conservé tel quel ; ne pas le présenter comme un artefact téléchargeable. Voir `ADRESSES.md` § 4.
 - **Corpus énergie** : https://huggingface.co/datasets/girard444/mttv-energy-flow-optimization
 - **Snippets** : https://huggingface.co/datasets/girard444/mttv-snippets
 - **Runs du quorum MPVR** : https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs
