@@ -53,11 +53,12 @@ C'est ici que l'opérateur Σ₂ entretient une parenté troublante avec la Loi 
 ![licence](https://img.shields.io/badge/licence-Apache--2.0%20%2F%20CC--BY--SA--4.0-lightgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20830060.svg)](https://doi.org/10.5281/zenodo.20830060)
 
-**Identifiants pérennes** — vérifiés sur `zenodo.org/api/records` le 2026-10-27 :
+**Identifiants pérennes** — vérifiés sur `zenodo.org/api/records` le 2026-10-27 ; résolution du
+DOI de concept **revérifiée le 2026-12-09** :
 
 | DOI | Rôle | Résolution constatée |
 |---|---|---|
-| [`10.5281/zenodo.20830060`](https://doi.org/10.5281/zenodo.20830060) | **concept** — pointe toujours vers la dernière version | v1.1.0, 2026-10-26 |
+| [`10.5281/zenodo.20830060`](https://doi.org/10.5281/zenodo.20830060) | **concept** — pointe toujours vers la dernière version | **v1.2.1**, 2026-11-01 (le 2026-12-09) |
 | [`10.5281/zenodo.23671596`](https://doi.org/10.5281/zenodo.23671596) | **version 1.1.0** | v1.1.0, 2026-10-26 |
 | [`10.5281/zenodo.17940301`](https://doi.org/10.5281/zenodo.17940301) | concept du **premier dépôt** (2025-12-15) | « MTTV-FLP. Un modèle transcalaire du vivant », version 1 |
 
@@ -65,6 +66,8 @@ C'est ici que l'opérateur Σ₂ entretient une parenté troublante avec la Loi 
 
 > **Entrée unique pour un lecteur pressé** : [`EXPANSION.md`](EXPANSION.md) — index stable, sans numéro de version.
 > **Adresses à transmettre à un tiers** — formes brutes, pièges de nommage, protocole de vérification : [`ADRESSES.md`](ADRESSES.md).
+> **Pour un agent ou un crawler** : [`llms.txt`](llms.txt) — points d'entrée ordonnés, une phrase de contexte par entrée, adresses `raw`.
+> **Concepts et graines, lisibles par une machine** : [`ramifications.yml`](ramifications.yml) — nom, type, définition courte, niveau `local` ou `reporté`, fichier source.
 > **Journal des versions** : [`CHANGELOG.md`](CHANGELOG.md).
 
 | Question | Réponse |

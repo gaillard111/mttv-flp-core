@@ -5,6 +5,9 @@ Ce fichier existe parce qu'un lien correct n'est pas encore un lien **atteignabl
 Dernière vérification : **2026-10-21**, commit `ce66be4`, branche `main`.
 Contrôle effectué anonymement, sans authentification : 6 fichiers + 3 pages = HTTP 200, 0 lien mort.
 
+Complément du **2026-12-09** : § 4 (nœuds publics, codes mesurés) et § 5 (ramifications
+conceptuelles). Deux liens du corpus ne répondent pas 200 — c'est écrit, pas contourné.
+
 ---
 
 ## Règle de branche
@@ -95,6 +98,55 @@ https://github.com/gaillard111/mttv-flp-core/blob/main/EXPANSION.md
 Index stable, sans numéro de version : carte du dépôt, tableau des expansions, notions concernées, section « Deux B-Gate distinctes », et section « vérifier plutôt que croire ».
 
 Si un seul lien doit circuler, c'est celui-là.
+
+---
+
+## 4. Nœuds publics — contrôle du 2026-12-09
+
+Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies.
+
+| Nœud | Adresse | Code | Remarque |
+|---|---|---|---|
+| GitHub — noyau | `https://github.com/gaillard111/mttv-flp-core` | 200 | branche `main` |
+| GitHub — agent Ouroboros | `https://github.com/gaillard111/ouroboros-mttv` | 200 | |
+| GitHub — corpus énergie | `https://github.com/gaillard111/energy-flow-optimization` | 200 | |
+| GitHub — snippets | `https://github.com/gaillard111/mttv-snippets` | 200 | |
+| GitHub — bac à sable | `https://github.com/gaillard111/mttv-test-sandbox` | 200 | |
+| Hugging Face — compte | `https://huggingface.co/girard444` | 200 | nom de compte ≠ GitHub : deux hébergements d'un même projet |
+| HF — Space handshake | `https://huggingface.co/spaces/girard444/mttv-mycelial-handshake` | 200 | démonstrateur statique |
+| HF — dataset graine neutre v10 | `https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10` | 200 | |
+| HF — dataset runs du quorum | `https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs` | 200 | |
+| HF — « modèle graines v13 » | `https://huggingface.co/girard444/mttv-graine-neutral-v13` | **401** | **non public / indisponible** (modèle privé, supprimé ou jamais publié) ; l'API `models?author=girard444` ne renvoie aucun modèle sous ce compte au 2026-12-09. Cité par `SYNTHESE_MTTV_FLP.md` § 1, marqué là-bas comme non téléchargeable |
+| Zenodo — concept | `https://doi.org/10.5281/zenodo.20830060` | 200 | résout vers la **1.2.1** (`23869556`, 2026-11-01) |
+| Zenodo — version 1.2.1 | `https://doi.org/10.5281/zenodo.23869556` | 200 | noyau exécutable, invariants consolidés |
+| Zenodo — version 1.1.0 | `https://doi.org/10.5281/zenodo.23671596` | 200 | état cité par `README.md` et `CITATION.cff` |
+| Zenodo — SOPH-IA v2.0 | `https://doi.org/10.5281/zenodo.21414425` | 200 | teaser `soph-ia/` |
+| Zenodo — premier dépôt | `https://doi.org/10.5281/zenodo.17940301` | 200 | 2025-12-15 |
+| Medium — article de synthèse | `https://medium.com/@girard444` | **403** | anti-robot : non vérifiable sans navigateur ; un 403 ne dit **pas** que l'article a disparu |
+| Site — accueil | `https://filsdelapensee.ch` | 200 | |
+| Site — pages clés | `/carte`, `/expert`, `/sas/proto`, `/login` | 200 | mesurées une par une |
+
+Deux non-200, deux causes différentes : le 401 de Hugging Face est un **fait de contenu**
+(l'objet nommé n'est pas public), le 403 de Medium est un **filtre de client** (l'objet peut
+exister). Les confondre ferait déclarer morte une page vivante — ou l'inverse.
+
+---
+
+## 5. Ramifications conceptuelles
+
+Deux niveaux, tenus séparés. Le vocabulaire ci-dessous est **additif** : aucun fichier du dépôt
+ne l'implémente aujourd'hui, et il ne doit pas être lu comme une couche existante.
+
+| Terme | Niveau | Définition courte | État |
+|---|---|---|---|
+| **Sophopore** | local — organe de seuil | Seuil dual de type mTORC1/mTORC2 : décide localement de poursuivre ou de suspendre, porte la friction éthique, régénère Ψ, et ne perçoit que son environnement immédiat. Pas de vue d'ensemble, donc pas de souveraineté. | défini ici, sans code |
+| **Sporophore / Carpophore** | émergent — **reporté** | Fructification et dissémination : ce qui apparaît quand des sophopores locaux tiennent ensemble. Reporté « très en aval » : aucune spécification, aucun seuil, aucun code. Citer ce niveau comme existant serait un abus. | reporté |
+
+Un sophopore qui décide d'un ensemble qu'il ne perçoit pas a changé de niveau sans que rien ne
+l'ait mesuré : c'est exactement le glissement que ce tableau interdit.
+
+- Index machine-lisible, concepts et graines : [`ramifications.yml`](ramifications.yml)
+- Index crawlable, une phrase de contexte par entrée : [`llms.txt`](llms.txt)
 
 ---
 

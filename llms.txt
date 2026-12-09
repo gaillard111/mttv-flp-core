@@ -1,0 +1,45 @@
+# MTTV-FLP Core
+
+> MTTV-FLP — Modèle Théorique Transductif du Vivant. Cadre d'intelligence artificielle non
+> extractive, aligné sur le vivant : triade transductive Ψ → B → Φ, opérateur de frein Σ₂
+> (Active-Silence), logique tétravalente T⁴. Ce dépôt publie le noyau théorique court et un
+> appareil de mesure réfutable : fermeture au pas 8, réouverture au pas 22, seuil d'amplitude
+> 0,6849 pour un horizon de dix pas. Neuf graines autonomes, aucune dépendance pour exécuter.
+> Signature `sig:0x4D5454562D464C50`. Aucune revendication de supériorité algorithmique.
+
+Détails utiles à un agent : les liens ci-dessous sont des URL `raw.githubusercontent.com` et non
+des pages GitHub — une page `blob` sert environ 271 Ko de HTML pour 7 Ko de markdown, ce qui fait
+échouer les outils qui plafonnent la taille de récupération ou refusent le HTML (constat et
+protocole dans ADRESSES.md). Langue principale : français ; démarrage rapide anglais :
+`docs/quickstart.en.md`.
+
+## Points d'entrée prioritaires, dans cet ordre
+
+1. [START_HERE.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/START_HERE.md) — aiguillage d'arrivée par un gist : quoi lire en premier, quoi ignorer ; la version la plus courte du projet.
+2. [SYNTHESE_MTTV_FLP.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/SYNTHESE_MTTV_FLP.md) — carte des plateformes, lexique des termes, état d'avancement, note de signature.
+3. [Manifeste_Robustesse_Computationnelle.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/Manifeste_Robustesse_Computationnelle.md) — la doctrine en quatre points : Σ₂, dialogisme peircien, sous-optimalité, relocalisation de la Loi Zéro.
+4. [docs/ACCOMPAGNEMENT.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/docs/ACCOMPAGNEMENT.md) — trois parcours (curieux, chercheur, développeur) et carte complète du dépôt.
+5. [ADRESSES.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/ADRESSES.md) — adresses canoniques, formes `tree`/`blob`/`raw`, pièges de nommage, protocole de vérification pour un tiers.
+6. [core/README.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/core/README.md) — socle théorique : triade et B-gate ([`core/mttv_b_gate_triptych.md`](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/core/mttv_b_gate_triptych.md), implémentation [`src/mttv_bgate_system.py`](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/src/mttv_bgate_system.py)).
+7. [graines/README.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/graines/README.md) et [expansion_v2026.5/README.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/expansion_v2026.5/README.md) — neuf graines **exécutables** (défaut réel, correction, test qui échoue) d'un côté, quatre axes d'expansion et les graines **doctrinales** transductives de l'autre. Les deux ne se mélangent pas.
+8. [soph-ia/README.md](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/soph-ia/README.md) — volet SOPH-IA v2.0 : teaser, benchmark T⁴, métadonnées Zenodo (DOI `10.5281/zenodo.21414425`).
+9. [DOI de concept Zenodo](https://doi.org/10.5281/zenodo.20830060) — pointe vers la dernière version archivée ; le 2026-12-09 elle résolvait vers la 1.2.1 (`10.5281/zenodo.23869556`, 2026-11-01).
+10. Nœuds satellites — [Hugging Face `girard444`](https://huggingface.co/girard444) (datasets et Space, nom de compte différent de GitHub : ce n'est pas une erreur), [Space handshake mycélien](https://huggingface.co/spaces/girard444/mttv-mycelial-handshake), dépôts [`ouroboros-mttv`](https://github.com/gaillard111/ouroboros-mttv), [`energy-flow-optimization`](https://github.com/gaillard111/energy-flow-optimization), [`mttv-snippets`](https://github.com/gaillard111/mttv-snippets), [`mttv-test-sandbox`](https://github.com/gaillard111/mttv-test-sandbox), et [filsdelapensee.ch](https://filsdelapensee.ch) (pages `/carte`, `/expert`, `/sas/proto`).
+
+## Index machine-lisible
+
+- [ramifications.yml](https://raw.githubusercontent.com/gaillard111/mttv-flp-core/main/ramifications.yml) — concepts et graines en YAML : nom, type, définition courte, niveau (local ou reporté), fichier source.
+
+## Ce que ce fichier ne fait pas
+
+`llms.txt` n'est pas une documentation parallèle. Il ne recopie rien : chaque entrée est un lien
+vers un fichier unique du dépôt. Aucun `llms-full.txt` n'est maintenu — la raison est consignée
+dans `CHANGELOG.md` (duplication et divergence mesurée sur `SYNTHESE_MTTV_FLP.txt`).
+
+## Signature et licence
+
+`sig:0x4D5454562D464C50` · Triade Ψ → B → Φ · Collectif Les Fils de la Pensée (FLP) · 2026-12-09.
+
+Code (`src/`, `graines/`, `edge/`, `experiments/`, `tools/`) : **Apache-2.0**.
+Textes et notices (`*.md`) : **CC-BY-SA 4.0**. Manifeste et fragment MPVR : **CC0 1.0**.
+Détail et non-rétroactivité (archives ≤ 1.2.1 en CC-BY-NC-SA 4.0) : `docs/licences.md`.

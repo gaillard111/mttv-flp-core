@@ -8,6 +8,8 @@ with an error if the defect comes back. That is all it claims.
   contains the faulty version, the corrected one, and the assertions that tell them apart.
 - **Start with the catalogue** — [`graines/README.md`](graines/README.md), one line per seed.
 - **Then the reasoning, if you want it** — [`SYNTHESE_MTTV_FLP.md`](SYNTHESE_MTTV_FLP.md).
+- **If you are a machine** — [`llms.txt`](llms.txt): ordered entry points with one line of
+  context each; [`ramifications.yml`](ramifications.yml): the same concepts and seeds as YAML.
 - **What you may ignore** — everything under `expansion_v2026.5/`, `docs/` and `protocols/`.
   That is a doctrinal corpus with its own vocabulary. It is not needed to read the code, and it
   is not what the gist was about.
@@ -32,6 +34,9 @@ en erreur si le défaut revient. C'est tout ce qu'il affirme.
   distinguent.
 - **Commencez par le catalogue** — [`graines/README.md`](graines/README.md).
 - **Puis le raisonnement, si vous en voulez** — [`SYNTHESE_MTTV_FLP.md`](SYNTHESE_MTTV_FLP.md).
+- **Si vous êtes une machine** — [`llms.txt`](llms.txt) : points d'entrée ordonnés, une phrase
+  de contexte chacun ; [`ramifications.yml`](ramifications.yml) : les mêmes concepts et graines
+  en YAML.
 - **Ce que vous pouvez ignorer** — tout ce qui est sous `expansion_v2026.5/`, `docs/` et
   `protocols/` : un corpus doctrinal avec son vocabulaire propre, inutile pour lire le code.
 

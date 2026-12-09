@@ -1,4 +1,11 @@
-﻿# Synthèse du projet MTTV-FLP — Juin 2026
+﻿ATTENTION — Ce fichier n’est plus maintenu.
+La source de vérité est SYNTHESE_MTTV_FLP.md, dans ce même dossier.
+Ce .txt est conservé uniquement pour ne pas casser d’éventuels liens existants.
+Il n’a pas été resynchronisé depuis le 2026-12-09 : le .md porte, lui, le DOI de concept à jour
+(1.2.1), les nœuds ajoutés, et les entrées de lexique Σ₂ et Active-Silence.
+======================================================================
+
+# Synthèse du projet MTTV-FLP — Juin 2026
 
 ## 1. Liens et références
 
@@ -11,7 +18,7 @@
 
 ### Hugging Face
 - **Dataset principal** : https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10
-- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13
+- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13 — ⚠️ NON PUBLIC / INDISPONIBLE (401 au contrôle du 2026-12-09)
 - **Corpus énergie** : https://huggingface.co/datasets/girard444/mttv-energy-flow-optimization
 - **Snippets** : https://huggingface.co/datasets/girard444/mttv-snippets
 

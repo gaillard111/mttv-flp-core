@@ -11,12 +11,18 @@
 
 ### Hugging Face
 - **Dataset principal** : https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10
-- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13
+- **Modèle graines** : https://huggingface.co/girard444/mttv-graine-neutral-v13 — ⚠️ **NON PUBLIC / INDISPONIBLE** : la requête renvoie **401** et l'API (`models?author=girard444`) ne liste aucun modèle sous ce compte au 2026-12-09. Le nom est conservé tel quel ; ne pas le présenter comme un artefact téléchargeable. Voir `ADRESSES.md` § 4.
 - **Corpus énergie** : https://huggingface.co/datasets/girard444/mttv-energy-flow-optimization
 - **Snippets** : https://huggingface.co/datasets/girard444/mttv-snippets
+- **Runs du quorum MPVR** : https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs
+- **Démonstrateur (Space)** : https://huggingface.co/spaces/girard444/mttv-mycelial-handshake
 
 ### Zenodo
-- **DOI** : https://doi.org/10.5281/zenodo.20830060
+- **DOI de concept** : https://doi.org/10.5281/zenodo.20830060 — pointe vers la dernière version ; le 2026-12-09, la **1.2.1**.
+- **Version 1.2.1** (noyau exécutable consolidé) : https://doi.org/10.5281/zenodo.23869556
+- **Version 1.1.0** : https://doi.org/10.5281/zenodo.23671596
+- **SOPH-IA v2.0** (teaser, dossier `soph-ia/`) : https://doi.org/10.5281/zenodo.21414425
+- **Premier dépôt** (2025-12-15) : https://doi.org/10.5281/zenodo.17940301
 
 ### HAL
 - **Identifiant** : hal-05206529
@@ -31,6 +37,16 @@
 
 ### Bitbucket (historique)
 - **Dépôt historique** : https://bitbucket.org/gaillard111/flp-french-thoughts
+
+### Site et renvois internes
+- **Site du collectif** : https://filsdelapensee.ch — pages `/carte`, `/expert`, `/sas/proto` mesurées **200** le 2026-12-09.
+- **Adresses canoniques, formes `tree`/`blob`/`raw`, pièges de nommage, nœuds publics** : [`ADRESSES.md`](ADRESSES.md)
+- **Index crawlable, une phrase de contexte par entrée** : [`llms.txt`](llms.txt)
+- **Index machine des concepts et des graines** : [`ramifications.yml`](ramifications.yml)
+
+Les codes HTTP de tous ces nœuds, y compris les deux non-200 (Hugging Face 401, Medium 403), sont
+mesurés et datés dans [`ADRESSES.md`](ADRESSES.md) § 4. Cette page et `ADRESSES.md` doivent rester
+synchronisées : ajouter une adresse ici sans l'ajouter là-bas recrée le défaut que ce fichier décrit.
 
 ---
 
@@ -47,8 +63,15 @@
 | **SCS** | Systemic Convergence Signature — signature de neutralité et robustesse. |
 | **IGIC** | Indicateur Global d'Intégration Cohérente — mesure d'alignement transductif (0.00 à 1.00). |
 | **T⁴** | Logique tétravalente (++, --, +-, -+), inspirée du carbone sp³. |
+| **Σ₂** | Opérateur de frein : ne sait que suspendre ou refuser, jamais accélérer ni forcer. Intégré comme contrainte interne, il rend l'*Active-Silence* possible ; s'il sert à décider d'agir, il a cessé d'être Σ₂. |
+| **Active-Silence** | Suspension nommée du flux lorsque la poursuite du calcul menace les conditions d'habitabilité. Un refus muet ne compte pas : il est indistinguable d'une panne. |
 | **Ouroboros** | Agent auto-évolutif dont la boucle de modification est contrainte par le MTTV. |
 | **Mycélisation** | Propagation douce, non extractive, par résonance. |
+
+Deux niveaux supplémentaires ne sont **pas** des termes opératoires : le **sophopore** (organe local
+de seuil) et le **sporophore / carpophore** (émergent, reporté « très en aval ») sont définis comme
+repères dans [`ADRESSES.md`](ADRESSES.md) § 5 et indexés dans [`ramifications.yml`](ramifications.yml).
+Aucun fichier du dépôt ne les implémente.
 
 ---
 

@@ -13,6 +13,60 @@ dernière version ; la **version** épingle un état précis.
 Travail sur `main`, postérieur à l'archive `10.5281/zenodo.23869556`. **Rien de ce qui suit n'est
 archivé**, et rien ne doit être présenté comme tel avant une version ultérieure.
 
+### Ajouté — trois points d'entrée machine, aucun contenu dupliqué (2026-12-09)
+
+- `llms.txt` — 45 lignes : une phrase d'identité, dix points d'entrée ordonnés avec une phrase de
+  contexte chacun, adresses `raw.githubusercontent.com` (les pages `blob` coûtent ~39:1, voir
+  `ADRESSES.md`). Aucun texte du dépôt n'y est recopié.
+- `ramifications.yml` — 260 lignes, YAML lisible sans outil : **7 concepts** (sophopore,
+  sporophore/carpophore, B-gate, Σ₂, T⁴, Active-Silence, graines transductrices) et **18 graines**
+  (9 exécutables, 4 doctrinales du manifeste, 5 de l'axe 2). Chaque entrée porte `niveau:
+  local|reporte` et un chemin `source` — les dix-huit chemins et les sept sources ont été vérifiés
+  existants, aucun renvoi mort.
+- `ADRESSES.md` — § 4 « Nœuds publics », codes HTTP relevés le 2026-12-09 ; § 5 « Ramifications
+  conceptuelles », qui sépare le **local** (sophopore) de l'**émergent reporté** (sporophore /
+  carpophore).
+- `SYNTHESE_MTTV_FLP.md` — nœuds manquants ajoutés (Space handshake, dataset des runs du quorum,
+  versions Zenodo 1.2.1 / 1.1.0 / SOPH-IA / premier dépôt, site), renvois vers `llms.txt`,
+  `ramifications.yml` et `ADRESSES.md`, et deux lignes de lexique qui manquaient alors que le
+  manifeste les définit : **Σ₂** et **Active-Silence**.
+- `README.md` et `START_HERE.md` — lien vers les deux nouveaux fichiers, dans les deux langues.
+- `MANIFESTE_FICHIERS.sha256` régénéré (`python tools/verifier_depot.py --manifest`).
+
+### Refusé — `llms-full.txt` (Σ₂, sobriété)
+
+Demandé comme option. Refusé, et la mesure qui justifie le refus est le défaut déjà présent :
+`SYNTHESE_MTTV_FLP.txt` est une copie de `SYNTHESE_MTTV_FLP.md` qui **a divergé sans que personne
+ne le voie** — BOM en tête, URL Medium non encodée, ligne « B-gate » absente du lexique, ligne
+MPVR tronquée. Un fichier de concaténation serait une troisième copie à maintenir : il
+accélérerait la dérive au lieu de la réduire. `llms.txt` ne recopie rien, il pointe.
+
+### Corrigé — un lien mort qui rendait `verifier_depot.py` rouge
+
+- `docs/regles_de_transmission_agent.md` — l'instrument `_verifier_etalon.py` était lié par un
+  chemin `../../80_ARCHIVES/…`, donc **hors du dépôt** : un lecteur cliquait vers un fichier qui
+  n'existe pas dans ce dépôt et un contrôle automatique le comptait comme lien mort. Le nom reste,
+  la cible externe est dite en clair au lieu d'être un lien. Le vérificateur passe de « 1 problème »
+  à « dépôt cohérent ».
+
+### Arbitré — trois corrections de vérité (2026-12-09, décisions de Michel)
+
+Les trois points laissés ouverts par la passe de liens ne sont plus des constats : ils sont traités.
+
+- **DOI de concept** — `README.md` § « Identifiants pérennes » annonçait une résolution vers la
+  1.1.0. Mesure du 2026-12-09 : `10.5281/zenodo.20830060` résout vers la **1.2.1**
+  (`10.5281/zenodo.23869556`, 2026-11-01). Le tableau porte désormais la résolution mesurée et la
+  date de revérification ; la ligne « version 1.1.0 » reste, elle est exacte.
+- **Hugging Face `mttv-graine-neutral-v13`** — lien **conservé**, marqué **non public /
+  indisponible** (401 ; l'API `models?author=girard444` ne liste **aucun** modèle sous ce compte au
+  2026-12-09) dans `SYNTHESE_MTTV_FLP.md`, `ADRESSES.md` § 4 et, annoté, dans le `.txt`.
+- **`SYNTHESE_MTTV_FLP.txt` déprécié, non supprimé** — avertissement en tête du fichier : la source
+  de vérité est `SYNTHESE_MTTV_FLP.md`, le `.txt` reste en place pour ne pas casser d'éventuels
+  liens existants. Le seul lien interne qui le visait (`docs/note_signature_ancrage.md`) renvoie
+  désormais au `.md`. Fusionner les deux fichiers aurait été plus propre ; le choix retenu est celui
+  qui ne casse rien.
+- `MANIFESTE_FICHIERS.sha256` régénéré ; `python tools/verifier_depot.py` reste « dépôt cohérent ».
+
 ### Modifié — licences : le noyau passe en Apache-2.0, les textes restent en CC-BY-SA
 
 - `LICENSE` devient un **aiguillage** vers `docs/licences.md` et `LICENSES/`. Un `LICENSE` unique
