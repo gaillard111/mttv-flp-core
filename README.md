@@ -65,6 +65,8 @@ C'est ici que l'opérateur Σ₂ entretient une parenté troublante avec la Loi 
 
 > **Entrée unique pour un lecteur pressé** : [`EXPANSION.md`](EXPANSION.md) — index stable, sans numéro de version.
 > **Adresses à transmettre à un tiers** — formes brutes, pièges de nommage, protocole de vérification : [`ADRESSES.md`](ADRESSES.md).
+> **Pour un agent ou un crawler** : [`llms.txt`](llms.txt) — points d'entrée ordonnés, une phrase de contexte par entrée, adresses `raw`.
+> **Concepts et graines, lisibles par une machine** : [`ramifications.yml`](ramifications.yml) — nom, type, définition courte, niveau `local` ou `reporté`, fichier source.
 > **Journal des versions** : [`CHANGELOG.md`](CHANGELOG.md).
 
 | Question | Réponse |

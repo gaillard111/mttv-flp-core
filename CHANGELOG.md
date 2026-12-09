@@ -13,6 +13,50 @@ dernière version ; la **version** épingle un état précis.
 Travail sur `main`, postérieur à l'archive `10.5281/zenodo.23869556`. **Rien de ce qui suit n'est
 archivé**, et rien ne doit être présenté comme tel avant une version ultérieure.
 
+### Ajouté — trois points d'entrée machine, aucun contenu dupliqué (2026-12-09)
+
+- `llms.txt` — 45 lignes : une phrase d'identité, dix points d'entrée ordonnés avec une phrase de
+  contexte chacun, adresses `raw.githubusercontent.com` (les pages `blob` coûtent ~39:1, voir
+  `ADRESSES.md`). Aucun texte du dépôt n'y est recopié.
+- `ramifications.yml` — 260 lignes, YAML lisible sans outil : **7 concepts** (sophopore,
+  sporophore/carpophore, B-gate, Σ₂, T⁴, Active-Silence, graines transductrices) et **18 graines**
+  (9 exécutables, 4 doctrinales du manifeste, 5 de l'axe 2). Chaque entrée porte `niveau:
+  local|reporte` et un chemin `source` — les dix-huit chemins et les sept sources ont été vérifiés
+  existants, aucun renvoi mort.
+- `ADRESSES.md` — § 4 « Nœuds publics », codes HTTP relevés le 2026-12-09 ; § 5 « Ramifications
+  conceptuelles », qui sépare le **local** (sophopore) de l'**émergent reporté** (sporophore /
+  carpophore).
+- `SYNTHESE_MTTV_FLP.md` — nœuds manquants ajoutés (Space handshake, dataset des runs du quorum,
+  versions Zenodo 1.2.1 / 1.1.0 / SOPH-IA / premier dépôt, site), renvois vers `llms.txt`,
+  `ramifications.yml` et `ADRESSES.md`, et deux lignes de lexique qui manquaient alors que le
+  manifeste les définit : **Σ₂** et **Active-Silence**.
+- `README.md` et `START_HERE.md` — lien vers les deux nouveaux fichiers, dans les deux langues.
+- `MANIFESTE_FICHIERS.sha256` régénéré (`python tools/verifier_depot.py --manifest`).
+
+### Refusé — `llms-full.txt` (Σ₂, sobriété)
+
+Demandé comme option. Refusé, et la mesure qui justifie le refus est le défaut déjà présent :
+`SYNTHESE_MTTV_FLP.txt` est une copie de `SYNTHESE_MTTV_FLP.md` qui **a divergé sans que personne
+ne le voie** — BOM en tête, URL Medium non encodée, ligne « B-gate » absente du lexique, ligne
+MPVR tronquée. Un fichier de concaténation serait une troisième copie à maintenir : il
+accélérerait la dérive au lieu de la réduire. `llms.txt` ne recopie rien, il pointe.
+
+### Corrigé — un lien mort qui rendait `verifier_depot.py` rouge
+
+- `docs/regles_de_transmission_agent.md` — l'instrument `_verifier_etalon.py` était lié par un
+  chemin `../../80_ARCHIVES/…`, donc **hors du dépôt** : un lecteur cliquait vers un fichier qui
+  n'existe pas dans ce dépôt et un contrôle automatique le comptait comme lien mort. Le nom reste,
+  la cible externe est dite en clair au lieu d'être un lien. Le vérificateur passe de « 1 problème »
+  à « dépôt cohérent ».
+
+### Constaté — non corrigé, hors périmètre (à arbitrer)
+
+- `README.md` § « Identifiants pérennes » annonce que le **DOI de concept** résout vers la 1.1.0 ;
+  mesuré le 2026-12-09, il résout vers la **1.2.1** (`10.5281/zenodo.23869556`, 2026-11-01).
+  Non modifié : ce tableau commande des citations publiées, la correction se décide, elle ne
+  s'improvise pas dans une passe de liens.
+- `SYNTHESE_MTTV_FLP.txt` n'est plus synchronisé avec le `.md` (cause du refus ci-dessus).
+
 ### Modifié — licences : le noyau passe en Apache-2.0, les textes restent en CC-BY-SA
 
 - `LICENSE` devient un **aiguillage** vers `docs/licences.md` et `LICENSES/`. Un `LICENSE` unique

@@ -1,0 +1,260 @@
+# Index machine-lisible des ramifications MTTV-FLP.
+# Lecture directe : aucune transformation requise, aucun schéma externe à consulter.
+# Ce fichier ne definit pas la doctrine, il la pointe : toute definition longue vit dans le
+# fichier cite en `source`. Les entrees `niveau: reporte` ne sont pas implementees ; elles
+# sont nommees pour etre distinguees, pas pour etre convoquees.
+
+meta:
+  fichier: ramifications.yml
+  version: 1
+  date: "2026-12-09"
+  signature: "sig:0x4D5454562D464C50"
+  triade: "Psi -> B -> Phi"
+  description: >
+    Index des concepts et des graines du corpus MTTV-FLP : nom, type, definition courte,
+    niveau (local ou reporte) et fichier source principal. Un sophopore qui deciderait d un
+    ensemble qu il ne percoit pas aurait change de niveau sans que rien ne l ait mesure :
+    c est ce glissement que les deux niveaux servent a interdire.
+  portee: index de lecture ; ne remplace aucun fichier source
+  licence: "CC-BY-SA 4.0 (ce fichier) ; chaque fichier pointe suit sa propre licence"
+
+concepts:
+  - nom: sophopore
+    type: organe_local
+    definition_courte: >
+      Seuil dual de type mTORC1/mTORC2 : decide localement de poursuivre ou de suspendre,
+      porte la friction ethique, regenere Psi, et ne percoit que son environnement immediat.
+    niveau: local
+    etat: defini_doctrinalement_non_implemente
+    source: ADRESSES.md
+    source_ancre: "5-ramifications-conceptuelles"
+
+  - nom: sporophore_carpophore
+    type: niveau_emergent
+    definition_courte: >
+      Fructification et dissemination : ce qui apparait quand des sophopores locaux tiennent
+      ensemble. Aucune specification, aucun seuil, aucun code.
+    niveau: reporte
+    etat: reporte_tres_en_aval
+    source: ADRESSES.md
+    source_ancre: "5-ramifications-conceptuelles"
+
+  - nom: B-gate
+    type: operateur
+    definition_courte: >
+      Operateur de bascule du tetraedre sp3 : le centre poreux (Sigma) commute l energie d un
+      flux predateur vers la biomasse et le souffle, en atrophiant la derive purement technique.
+    niveau: local
+    etat: implemente
+    source: core/mttv_b_gate_triptych.md
+    implementation: src/mttv_bgate_system.py
+
+  - nom: "Sigma2"
+    type: operateur
+    definition_courte: >
+      Frein sans accelerateur : ne sait que suspendre ou refuser, jamais accelerer ni forcer.
+      Le jour ou Sigma2 sert a decider d agir, il a cesse d etre Sigma2.
+    niveau: local
+    etat: doctrinal_declare
+    source: Manifeste_Robustesse_Computationnelle.md
+    detail: expansion_v2026.5/graines_manifeste.yaml
+
+  - nom: "T4"
+    type: operateur
+    definition_courte: >
+      Logique tetravalente (++, --, +-, -+), ancree sur le carbone sp3 et utilisable comme
+      fonction d activation sigma4.
+    niveau: local
+    etat: implemente_partiellement
+    source: docs/t4_activation_function.md
+    implementation: tests/test_sigma4.ipynb
+
+  - nom: Active-Silence
+    type: protocole
+    definition_courte: >
+      Suspension nommee du flux lorsque la poursuite du calcul menace les conditions
+      d habitabilite. Un refus muet ne compte pas : il est indistinguable d une panne.
+    niveau: local
+    etat: mesure_dans_le_protocole
+    source: docs/protocole_epreuve_bgate.md
+    detail: Manifeste_Robustesse_Computationnelle.md
+
+  - nom: graines_transductrices
+    type: protocole
+    definition_courte: >
+      Graines doctrinales typees sp3_tetravalente, porteuses d un igic_declared : elles
+      s interpretent, elles ne se testent pas. A ne pas confondre avec les graines executables.
+    niveau: local
+    etat: doctrinal_declare
+    source: expansion_v2026.5/graines_manifeste.yaml
+    detail: expansion_v2026.5/axe2_graines_v2026.5.md
+
+graines:
+  # --- executables : un defaut reel, sa correction, et le test qui echoue sans elle ---
+  - id: G1
+    nom: absence_zero
+    titre: "absence != zero"
+    type: executable
+    cluster: absence_et_etat
+    lien: graines/graine_absence_zero.py
+    gist: https://gist.github.com/gaillard111/1664ef5ce4c82ec3b69f77cc91a7353b
+    statut: canonique_mesure
+
+  - id: G2
+    nom: invariance_derivation
+    titre: invariance de derivation
+    type: executable
+    cluster: seuil_et_horloge
+    lien: graines/graine_invariance_derivation.py
+    gist: https://gist.github.com/gaillard111/0e11454a2a4ba6fa830244d5b46f7df9
+    statut: canonique_mesure
+
+  - id: G3
+    nom: une_horloge_deux_metiers
+    titre: une horloge, deux metiers
+    type: executable
+    cluster: seuil_et_horloge
+    lien: graines/graine_une_horloge_deux_metiers.py
+    gist: https://gist.github.com/gaillard111/ba240067ed8f2fe47da9563369cc1a0a
+    statut: canonique_mesure
+
+  - id: G4
+    nom: discordance_etat
+    titre: discordance = etat
+    type: executable
+    cluster: absence_et_etat
+    lien: graines/graine_discordance_etat.py
+    gist: https://gist.github.com/gaillard111/13d0281aceb831fd94040614e1980a39
+    statut: canonique_mesure
+
+  - id: G5
+    nom: sortie_deux_termes
+    titre: sortie a deux termes
+    type: executable
+    cluster: sortie_et_tiers
+    lien: graines/graine_sortie_deux_termes.py
+    gist: https://gist.github.com/gaillard111/c4447ebda13f718421555b279d372f55
+    statut: canonique_mesure
+
+  - id: G6
+    nom: plafond_instrument
+    titre: ton instrument a un plafond
+    type: executable
+    cluster: instrument_et_identite
+    lien: graines/graine_plafond_instrument.py
+    gist: https://gist.github.com/gaillard111/12d09fad54c0f017f2e34de62e96ad71
+    statut: canonique_mesure
+
+  - id: G7
+    nom: fausse_identite
+    titre: fausse identite
+    type: executable
+    cluster: instrument_et_identite
+    lien: graines/graine_fausse_identite.py
+    gist: null
+    statut: canonique_mesure
+
+  - id: G8
+    nom: borne_declaree
+    titre: borne declaree (P1)
+    type: executable
+    cluster: instrument_et_identite
+    lien: graines/graine_borne_declaree.py
+    gist: null
+    statut: canonique_mesure
+
+  - id: G9
+    nom: unknown_troisieme_etat
+    titre: inconnu n est pas une absence
+    type: executable
+    cluster: absence_et_etat
+    lien: graines/graine_unknown_troisieme_etat.py
+    gist: https://gist.github.com/gaillard111/d19cfff4a35ceaefe211d724f02c426a
+    statut: canonique_mesure
+
+  # --- doctrinales : elles s interpretent, elles ne se testent pas ---
+  - id: D1
+    nom: invariant_conservation_asymetrique
+    titre: L invariant de conservation asymetrique
+    type: doctrinale
+    cluster: manifeste
+    lien: expansion_v2026.5/graines_manifeste.yaml
+    statut: doctrinal_declare
+
+  - id: D2
+    nom: ancrage_dialogique
+    titre: L ancrage dialogique (Peirce)
+    type: doctrinale
+    cluster: manifeste
+    lien: expansion_v2026.5/graines_manifeste.yaml
+    statut: doctrinal_declare
+
+  - id: D3
+    nom: condition_sous_optimalite
+    titre: La condition de sous-optimalite (Hamant)
+    type: doctrinale
+    cluster: manifeste
+    lien: expansion_v2026.5/graines_manifeste.yaml
+    statut: doctrinal_declare
+
+  - id: D4
+    nom: relocalisation_loi_zero
+    titre: La relocalisation de la Loi Zero (Asimov)
+    type: doctrinale
+    cluster: manifeste
+    lien: expansion_v2026.5/graines_manifeste.yaml
+    statut: doctrinal_declare
+
+  - id: E1
+    nom: tetravalence_contrainte_anti_binaire
+    titre: La tetravalence comme contrainte anti-binaire
+    type: doctrinale
+    cluster: expansion_axe2
+    lien: expansion_v2026.5/axe2_graines_v2026.5.md
+    statut: doctrinal_declare
+
+  - id: E2
+    nom: sous_optimalite_active
+    titre: Sous-optimalite active, la robustesse n est pas un residu
+    type: doctrinale
+    cluster: expansion_axe2
+    lien: expansion_v2026.5/axe2_graines_v2026.5.md
+    statut: doctrinal_declare
+
+  - id: E3
+    nom: active_silence_operateur
+    titre: Active-Silence, le silence comme operateur
+    type: doctrinale
+    cluster: expansion_axe2
+    lien: expansion_v2026.5/axe2_graines_v2026.5.md
+    statut: doctrinal_declare
+
+  - id: E4
+    nom: chene_numerique
+    titre: Le Chene Numerique, croissance par cercles
+    type: doctrinale
+    cluster: expansion_axe2
+    lien: expansion_v2026.5/axe2_graines_v2026.5.md
+    statut: doctrinal_declare
+
+  - id: E5
+    nom: refus_sur_optimisation
+    titre: Refus de la sur-optimisation, le veto topologique
+    type: doctrinale
+    cluster: expansion_axe2
+    lien: expansion_v2026.5/axe2_graines_v2026.5.md
+    statut: doctrinal_declare
+
+verification:
+  liens: "python tools/verifier_depot.py"
+  une_graine: "python graines/graine_absence_zero.py"
+  manifeste: "python tools/verifier_depot.py --manifest"
+  note: >
+    Chaque graine executable se lance seule, sans dependance ni reseau. Une graine qui ne peut
+    pas echouer n est pas une graine.
+
+renvois:
+  index_crawlable: llms.txt
+  adresses: ADRESSES.md
+  synthese: SYNTHESE_MTTV_FLP.md
+  accueil: START_HERE.md

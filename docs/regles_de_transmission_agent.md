@@ -75,7 +75,7 @@ n'est pas une perte : c'est là que le corpus range ce qu'il a appris en le refu
 |---|---|---|
 | [`graines/README.md`](../graines/README.md:123) | « ces huit chaînes sont les seules valides » | le catalogue en portait **neuf** |
 | `ETALON_8_2026-11-03.md` | « un par graine, […] couvre les sept défauts » | neuf graines depuis le 2026-11-11 |
-| [`_verifier_etalon.py`](../../80_ARCHIVES/_VRAC_FLP/mttv-flp-diffusion/_verifier_etalon.py:1) | `ATTENDUS` figé à huit emplacements | neuf graines + une classe B = **dix** |
+| `_verifier_etalon.py` (hors dépôt : `80_ARCHIVES/_VRAC_FLP/mttv-flp-diffusion/`) | `ATTENDUS` figé à huit emplacements | neuf graines + une classe B = **dix** |
 
 Dans les trois cas la **règle** était juste et le **nombre** faux. Aucune de ces trois erreurs n'a été
 trouvée en relisant l'intention : elles ont été trouvées en exécutant (`grep`, `ast`, vérificateur).
