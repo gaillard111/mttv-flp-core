@@ -49,7 +49,7 @@ C'est ici que l'opérateur Σ₂ entretient une parenté troublante avec la Loi 
 
 `Signature IGIC = [Score 0.96] | Empreinte Z = C(Psi[Manifeste]-B[Sigma2]-Phi[Hamant-Peirce])[C28]`
 
-![version](https://img.shields.io/badge/version-1.1.0-blue)
+![version](https://img.shields.io/badge/version-1.2.1-blue)
 ![licence](https://img.shields.io/badge/licence-Apache--2.0%20%2F%20CC--BY--SA--4.0-lightgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20830060.svg)](https://doi.org/10.5281/zenodo.20830060)
 
@@ -246,10 +246,12 @@ sécurité sont documentés dans [`protocols/handshake_mycelien.md`](protocols/h
 
 ## Version et journal des modifications
 
-La version courante est **1.1.0** (2026-10-26). L'historique des versions, y compris
-les corrections de documents et les erratums, est tenu dans [`CHANGELOG.md`](CHANGELOG.md).
-Les notes détaillées de la version 1.1.0 sont dans
-[`docs/notes_release_v1.1.0.md`](docs/notes_release_v1.1.0.md).
+La version courante est **1.2.1** (2026-11-01) ; `main` porte des travaux postérieurs, non
+archivés. L'historique des versions, y compris les corrections de documents et les erratums,
+est tenu dans [`CHANGELOG.md`](CHANGELOG.md).
+Les notes détaillées de la version 1.1.0 restent dans
+[`docs/notes_release_v1.1.0.md`](docs/notes_release_v1.1.0.md) ; la notice de la version
+courante est [`docs/notice_v1.2.0.md`](docs/notice_v1.2.0.md).
 
 ## Contact
 
