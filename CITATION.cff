@@ -23,7 +23,10 @@ authors:
     affiliation: "Collectif Les Fils de la Pensée (FLP)"
 version: "1.2.1"
 date-released: "2026-11-01"
-license: CC-BY-NC-SA-4.0
+license:
+  - Apache-2.0
+  - CC-BY-SA-4.0
+license-url: "https://github.com/gaillard111/mttv-flp-core/blob/main/docs/licences.md"
 doi: 10.5281/zenodo.20830060
 identifiers:
   - type: doi

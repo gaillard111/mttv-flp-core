@@ -78,6 +78,9 @@ Les trois points laissés ouverts par la passe de liens ne sont plus des constat
 - `docs/licences.md` réécrit : décision du 2026-11-27, deux exceptions CC0, non-rétroactivité, et la
   liste de contrôle de ce qu'il faudra changer **au dépôt** (DOI de concept `10.5281/zenodo.20830060`,
   `.zenodo.json`, `CITATION.cff`).
+- `CITATION.cff` : `license` passe de `CC-BY-NC-SA-4.0` à la liste `[Apache-2.0, CC-BY-SA-4.0]`
+  avec `license-url` vers `docs/licences.md` — la valeur unique contredisait le découpage par
+  extension depuis le 2026-11-27.
 - **Aucune version déposée n'est concernée** : 1.0.0 → 1.2.1 restent CC-BY-NC-SA 4.0, tags et DOI
   figés (`CONTRIBUTING.md` §1.2 et §1.3).
 
