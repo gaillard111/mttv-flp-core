@@ -50,19 +50,23 @@ C'est ici que l'opérateur Σ₂ entretient une parenté troublante avec la Loi 
 `Signature IGIC = [Score 0.96] | Empreinte Z = C(Psi[Manifeste]-B[Sigma2]-Phi[Hamant-Peirce])[C28]`
 
 ![version](https://img.shields.io/badge/version-1.2.1-blue)
-![licence](https://img.shields.io/badge/licence-Apache--2.0%20%2F%20CC--BY--SA--4.0-lightgrey)
+![licences de main](https://img.shields.io/badge/licences%20de%20main-Apache--2.0%20%2F%20CC--BY--SA--4.0-lightgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20830060.svg)](https://doi.org/10.5281/zenodo.20830060)
 
+> Le badge de licences décrit **`main`**. L'archive déposée **1.2.1** (`10.5281/zenodo.23869556`) reste
+> sous **CC-BY-NC-SA 4.0** — non-rétroactivité, voir [`docs/licences.md`](docs/licences.md).
+
 **Identifiants pérennes** — vérifiés sur `zenodo.org/api/records` le 2026-10-27 ; résolution du
-DOI de concept **revérifiée le 2026-12-09** :
+DOI de concept et de la version 1.2.1 **revérifiée le 2026-12-17** :
 
 | DOI | Rôle | Résolution constatée |
 |---|---|---|
-| [`10.5281/zenodo.20830060`](https://doi.org/10.5281/zenodo.20830060) | **concept** — pointe toujours vers la dernière version | **v1.2.1**, 2026-11-01 (le 2026-12-09) |
+| [`10.5281/zenodo.20830060`](https://doi.org/10.5281/zenodo.20830060) | **concept** — pointe toujours vers la dernière version | **v1.2.1**, 2026-11-01 (le 2026-12-17) |
+| [`10.5281/zenodo.23869556`](https://doi.org/10.5281/zenodo.23869556) | **version 1.2.1** — archive du 2026-11-01 | v1.2.1, 2026-11-01 (sous le concept `20830060`) |
 | [`10.5281/zenodo.23671596`](https://doi.org/10.5281/zenodo.23671596) | **version 1.1.0** | v1.1.0, 2026-10-26 |
 | [`10.5281/zenodo.17940301`](https://doi.org/10.5281/zenodo.17940301) | concept du **premier dépôt** (2025-12-15) | « MTTV-FLP. Un modèle transcalaire du vivant », version 1 |
 
-> Citer **le concept** (`20830060`) pour renvoyer à l'état courant ; citer **la version** (`23671596`) pour épingler ce qui a été lu.
+> Citer **le concept** (`20830060`) pour renvoyer à l'état courant ; citer **la version** pour épingler ce qui a été lu : `23869556` pour la 1.2.1, `23671596` pour la 1.1.0.
 
 > **Entrée unique pour un lecteur pressé** : [`EXPANSION.md`](EXPANSION.md) — index stable, sans numéro de version.
 > **Adresses à transmettre à un tiers** — formes brutes, pièges de nommage, protocole de vérification : [`ADRESSES.md`](ADRESSES.md).

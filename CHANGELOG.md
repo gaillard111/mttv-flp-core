@@ -13,6 +13,14 @@ dernière version ; la **version** épingle un état précis.
 Travail sur `main`, postérieur à l'archive `10.5281/zenodo.23869556`. **Rien de ce qui suit n'est
 archivé**, et rien ne doit être présenté comme tel avant une version ultérieure.
 
+### Corrigé — identifiants Zenodo et licences (2026-12-17)
+
+- `README.md` — le tableau des identifiants porte désormais la **version 1.2.1** (`10.5281/zenodo.23869556`, 2026-11-01) ; la note « citer **la version** (`23671596`) » envoyait vers la **1.1.0** alors que la version courante est la 1.2.1 : elle cite maintenant `23869556` pour la 1.2.1 et `23671596` pour la 1.1.0.
+- `README.md` — badge de licence libellé « licences de main » et note ajoutée sous les badges : l'archive déposée 1.2.1 reste en **CC-BY-NC-SA 4.0** (non-rétroactivité, `docs/licences.md`).
+- `ADRESSES.md` § 4 — inventaire Hugging Face reconstitué par l'API le 2026-12-17 : **12 datasets, 1 Space, 0 modèle**, licence par dataset (deux datasets sans licence déclarée), dont `mttv-post-riemann` (3 fichiers, aucune ligne de données) et `mttv-flp-eval` (config `t4_v1`, dev/test).
+- `MANIFESTE_FICHIERS.sha256` régénéré (`python tools/verifier_depot.py --manifest`).
+- Origine : vérification de l'audit externe reçu le 2026-12-16 (rapport `VERIFICATION_AUDIT_IA_MTTV_2026-12-16.md` du suivi).
+
 ### Ajouté — trois points d'entrée machine, aucun contenu dupliqué (2026-12-09)
 
 - `llms.txt` — 45 lignes : une phrase d'identité, dix points d'entrée ordonnés avec une phrase de

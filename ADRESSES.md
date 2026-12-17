@@ -101,9 +101,11 @@ Si un seul lien doit circuler, c'est celui-là.
 
 ---
 
-## 4. Nœuds publics — contrôle du 2026-12-09
+## 4. Nœuds publics — contrôle du 2026-12-09, inventaire HF reconstitué le 2026-12-17
 
-Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies.
+Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies. Inventaire Hugging
+Face reconstitué par l'API (`datasets?author=girard444`, `spaces?author=girard444`,
+`models?author=girard444`) le **2026-12-17** : **12 datasets, 1 Space, 0 modèle**.
 
 | Nœud | Adresse | Code | Remarque |
 |---|---|---|---|
@@ -113,9 +115,20 @@ Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies.
 | GitHub — snippets | `https://github.com/gaillard111/mttv-snippets` | 200 | |
 | GitHub — bac à sable | `https://github.com/gaillard111/mttv-test-sandbox` | 200 | |
 | Hugging Face — compte | `https://huggingface.co/girard444` | 200 | nom de compte ≠ GitHub : deux hébergements d'un même projet |
-| HF — Space handshake | `https://huggingface.co/spaces/girard444/mttv-mycelial-handshake` | 200 | démonstrateur statique |
-| HF — dataset graine neutre v10 | `https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10` | 200 | |
-| HF — dataset runs du quorum | `https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs` | 200 | |
+| HF — Space handshake | `https://huggingface.co/spaces/girard444/mttv-mycelial-handshake` | 200 | démonstrateur statique ; **seul Space** du compte |
+| HF — modèles du compte | `https://huggingface.co/api/models?author=girard444` | 200 | **0 modèle** le 2026-12-17 |
+| HF — dataset graine neutre v10 | `https://huggingface.co/datasets/girard444/mttv-graine-neutral-v10` | 200 | licence `mit` |
+| HF — dataset runs du quorum | `https://huggingface.co/datasets/girard444/mttv-mpvr-quorum-runs` | 200 | licence `cc-by-nc-sa-4.0` |
+| HF — dataset mpvr-glocal | `https://huggingface.co/datasets/girard444/mttv-flp-mpvr-glocal` | 200 | licence `cc0-1.0` |
+| HF — dataset énergie | `https://huggingface.co/datasets/girard444/mttv-energy-flow-optimization` | 200 | licence `cc-by-sa-4.0` |
+| HF — dataset snippets | `https://huggingface.co/datasets/girard444/mttv-snippets` | 200 | **sans licence** dans la carte |
+| HF — dataset membrane v1 | `https://huggingface.co/datasets/girard444/mttv-flp-membrane-v1` | 200 | licence `cc-by-4.0` |
+| HF — dataset flp-eval | `https://huggingface.co/datasets/girard444/mttv-flp-eval` | 200 | licence `cc-by-4.0` ; config `t4_v1` (dev/test) |
+| HF — dataset flp-alignment | `https://huggingface.co/datasets/girard444/mttv-flp-alignment` | 200 | **sans licence** dans la carte |
+| HF — dataset post-riemann | `https://huggingface.co/datasets/girard444/mttv-post-riemann` | 200 | licence `cc-by-nc-sa-4.0` ; 3 fichiers (PDF + README) — **aucune ligne de données** |
+| HF — dataset test-sandbox | `https://huggingface.co/datasets/girard444/mttv-test-sandbox` | 200 | |
+| HF — dataset MPVR-v1 | `https://huggingface.co/datasets/girard444/MPVR-v1` | 200 | licence `mit` |
+| HF — dataset SOPH-IA-Teaser | `https://huggingface.co/datasets/girard444/SOPH-IA-Teaser` | 200 | licence `mit` |
 | HF — « modèle graines v13 » | `https://huggingface.co/girard444/mttv-graine-neutral-v13` | **401** | **non public / indisponible** (modèle privé, supprimé ou jamais publié) ; l'API `models?author=girard444` ne renvoie aucun modèle sous ce compte au 2026-12-09. Cité par `SYNTHESE_MTTV_FLP.md` § 1, marqué là-bas comme non téléchargeable |
 | Zenodo — concept | `https://doi.org/10.5281/zenodo.20830060` | 200 | résout vers la **1.2.1** (`23869556`, 2026-11-01) |
 | Zenodo — version 1.2.1 | `https://doi.org/10.5281/zenodo.23869556` | 200 | noyau exécutable, invariants consolidés |
@@ -129,6 +142,10 @@ Codes relevés par `curl`, anonyme, `User-Agent` de robot, redirections suivies.
 Deux non-200, deux causes différentes : le 401 de Hugging Face est un **fait de contenu**
 (l'objet nommé n'est pas public), le 403 de Medium est un **filtre de client** (l'objet peut
 exister). Les confondre ferait déclarer morte une page vivante — ou l'inverse.
+
+Les licences du compte Hugging Face sont **hétérogènes** — `mit`, `cc-by-4.0`, `cc-by-sa-4.0`,
+`cc0-1.0`, `cc-by-nc-sa-4.0`, ou **absentes** (deux datasets sans licence déclarée) : la colonne
+Remarque fait foi, et une licence lue sur un dépôt ne s'étend pas aux autres.
 
 ---
 
