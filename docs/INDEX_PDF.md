@@ -65,6 +65,12 @@ est celui de `core/`, parce que le « 5 » appartient à la série numérotée `
 (0, 1, 2, 4, **5**, 6, 9, 9.1…). L'exemplaire supprimé reste accessible dans
 l'historique Git et dans l'archive Zenodo v1.1.0.
 
+**Version canonique du texte (2026-12-17).** Le texte à lire et à citer est
+[`../core/benchmark-ultime.md`](../core/benchmark-ultime.md) — réconcilié depuis le PDF
+(édition du 2026-05-08), un ODT intermédiaire et la citation FLP 2.0 n° 502610 ; il porte
+notamment le « Point 7 — Invariants de routage polyfocal (MPVR + SCS) ». Le PDF reste
+l'édition archivée, empreinte comprise.
+
 Un index des PDF ne doit pas devenir une deuxième source de vérité : si un fichier est
 ajouté, retiré ou remplacé, **cette page se met à jour dans le même commit**, et
 [`../tools/verifier_depot.py`](../tools/verifier_depot.py) le vérifie (présence des

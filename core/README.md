@@ -12,7 +12,7 @@ avant de mesurer.
 |---|---|
 | [`mttv_flp_synthese_manifeste.md`](mttv_flp_synthese_manifeste.md) | Synthèse du modèle et du manifeste — la lecture la plus courte |
 | [`mttv_b_gate_triptych.md`](mttv_b_gate_triptych.md) | Noyau de la B-gate : triade **Ψ → B → Φ**, noyau scalaire |
-| [`benchmark-ultime-errata-2026-12-17.md`](benchmark-ultime-errata-2026-12-17.md) | Ajout au *Benchmark ultime* (2026-12-17) : « Point 7 — Invariants de routage polyfocal (MPVR + SCS) », repris verbatim de la base FLP 2.0 (citation 502610) |
+| [`benchmark-ultime.md`](benchmark-ultime.md) | **Benchmark ultime MTTV-FLP — version canonique du 2026-12-17** : texte réconcilié (Point 7 MPVR+SCS, Extension…). Le PDF `5 Benchmark ultime MTTV-FLP.pdf` reste l'édition archivée du 2026-05-08 |
 
 ## PDF fondateurs (14)
 

@@ -13,10 +13,12 @@ dernière version ; la **version** épingle un état précis.
 Travail sur `main`, postérieur à l'archive `10.5281/zenodo.23869556`. **Rien de ce qui suit n'est
 archivé**, et rien ne doit être présenté comme tel avant une version ultérieure.
 
-### Ajouté — errata du Benchmark ultime (2026-12-17)
+### Ajouté — Benchmark ultime, version canonique réconciliée (2026-12-17)
 
-- `core/benchmark-ultime-errata-2026-12-17.md` — ajout au *Benchmark ultime MTTV-FLP* : un bloc neuf, « Point 7 — Invariants de routage polyfocal (MPVR + SCS) », repris **verbatim** de la base FLP 2.0 (citation n° 502610, page publique `filsdelapensee.ch/quote/502610`). Le PDF de référence garde son empreinte (`3fa2838b…`, 202 288 octets) : l'errata ne le réécrit pas.
-- `core/README.md` — l'errata est lisible depuis la table des textes de `core/`.
+- `core/benchmark-ultime.md` — **version canonique du *Benchmark ultime MTTV-FLP***, réconciliée depuis les trois états retrouvés : le PDF `core/5 Benchmark ultime MTTV-FLP.pdf` (2026-05-08, 202 288 octets, sha256 `3fa2838b…`, inchangé), l'ODT du 2026-08-22 (hors dépôt, accents dégradés) et la citation FLP 2.0 n° 502610 (page publique `filsdelapensee.ch/quote/502610`, relevé du 2026-12-17), qui fait foi. Le texte est recopié mot pour mot ; la mise en forme Markdown est la seule intervention.
+- Différences avec le PDF, listées dans le fichier : ajout du « Point 7 — Invariants de routage polyfocal (MPVR + SCS) » ; « Objectif du Benchmark » et « Protocole de Test en deux phases » ; « Extension — Marge démographique et durée » ; serment à « quatre gestes » ; retrait de l'ancien « Point 5 » métaphysique ; renumérotation (Formule de collaboration 6 → 5, Protocole mycélien 7 → 6).
+- Le PDF de référence **n'est pas réécrit** (empreinte, archive Zenodo 1.2.1) : il reste l'édition archivée du 2026-05-08.
+- `core/README.md` — lien depuis la table des textes de `core/`. `docs/INDEX_PDF.md` — la note sur le benchmark renvoie à la version canonique.
 - `MANIFESTE_FICHIERS.sha256` régénéré.
 
 ### Corrigé — identifiants Zenodo et licences (2026-12-17)
