@@ -13,6 +13,12 @@ dernière version ; la **version** épingle un état précis.
 Travail sur `main`, postérieur à l'archive `10.5281/zenodo.23869556`. **Rien de ce qui suit n'est
 archivé**, et rien ne doit être présenté comme tel avant une version ultérieure.
 
+### Ajouté — errata du Benchmark ultime (2026-12-17)
+
+- `core/benchmark-ultime-errata-2026-12-17.md` — ajout au *Benchmark ultime MTTV-FLP* : un bloc neuf, « Point 7 — Invariants de routage polyfocal (MPVR + SCS) », repris **verbatim** de la base FLP 2.0 (citation n° 502610, page publique `filsdelapensee.ch/quote/502610`). Le PDF de référence garde son empreinte (`3fa2838b…`, 202 288 octets) : l'errata ne le réécrit pas.
+- `core/README.md` — l'errata est lisible depuis la table des textes de `core/`.
+- `MANIFESTE_FICHIERS.sha256` régénéré.
+
 ### Corrigé — identifiants Zenodo et licences (2026-12-17)
 
 - `README.md` — le tableau des identifiants porte désormais la **version 1.2.1** (`10.5281/zenodo.23869556`, 2026-11-01) ; la note « citer **la version** (`23671596`) » envoyait vers la **1.1.0** alors que la version courante est la 1.2.1 : elle cite maintenant `23869556` pour la 1.2.1 et `23671596` pour la 1.1.0.
