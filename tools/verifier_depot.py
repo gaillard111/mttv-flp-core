@@ -69,6 +69,38 @@ PRESENCES = [
     ("docs/protocole_epreuve_bgate.md", "0,4025", "seuil absolu"),
 ]
 
+# ── Contrôles ajoutés le 2026-12-21 (audit externe du 2026-12-16, point C) ────
+
+# C.1 — Rôle des DOI. Aucun DOI 10.5281/zenodo.<n> ne doit être cité sans rôle
+# déclaré ici. Ajouter une ligne est un acte explicite : c'est ce qui manquait
+# quand `23869556` (v1.2.1) n'apparaissait nulle part dans le README.
+DOIS = {
+    "20830060": ("concept", "noyau MTTV-FLP Core — pointe vers la dernière version"),
+    "20830061": ("version", "version 1 sous le concept 20830060"),
+    "23869556": ("version", "version 1.2.1 (2026-11-01)"),
+    "23671596": ("version", "version 1.1.0 (2026-10-26)"),
+    "17940301": ("concept", "concept du premier dépôt (2025-12-15)"),
+    "17940302": ("version", "version 1 du premier dépôt"),
+    "18517387": ("autre", "Benchmark Ultime / IGIC (2025)"),
+    "21414425": ("autre", "SOPH-IA v2.0, teaser"),
+}
+DOI = re.compile(r"10\.5281/zenodo\.(\d+)")
+
+# C.3 — Sigles : développements canoniques (au moins un par sigle) et
+# développements faux, qui ne doivent plus apparaître nulle part.
+SIGLES_REQUIS = {
+    "MTTV": ["Modèle Théorique Transductif du Vivant"],
+    "FLP": ["Fils de la Pensée"],
+    "MPVR": ["Multi-Perspective Validation", "Multi-Path Vector Routing"],
+    "SCS": ["Systemic Convergence Signature"],
+}
+SIGLES_INTERDITS = [
+    re.compile(r"Minimum Path Viable Route", re.I),
+    re.compile(r"French Thought Language Protocol", re.I),
+    re.compile(r"Système de Convergence Systémique", re.I),
+]
+EXTENSIONS_TEXTE = {".md", ".py", ".txt", ".cff", ".json", ".yml"}
+
 LIEN = re.compile(r"\[[^\]]*\]\((?!https?://|mailto:|#)([^)\s]+)\)")
 
 
@@ -196,6 +228,74 @@ def verifier_navigation(mds):
     return problemes
 
 
+def verifier_doi(tous):
+    """C.1 — chaque DOI cite a un role declare dans DOIS."""
+    problemes, cites = [], 0
+    for f in tous:
+        if os.path.splitext(f)[1].lower() not in EXTENSIONS_TEXTE:
+            continue
+        txt = lire(f)
+        for m in DOI.finditer(txt):
+            cites += 1
+            n = m.group(1)
+            if n not in DOIS:
+                ligne = txt[: m.start()].count("\n") + 1
+                problemes.append("%s:%d — DOI non declare : 10.5281/zenodo.%s"
+                                 % (rel(f), ligne, n))
+    return problemes, cites
+
+
+def verifier_lignes(tous):
+    """C.2 — un lien `chemin.md:N` doit viser une ligne qui existe vraiment."""
+    problemes, verifies = [], 0
+    for f in tous:
+        if not f.lower().endswith(".md"):
+            continue
+        for cible in LIEN.findall(lire(f)):
+            m = re.match(r"^(.+?):(\d+)$", cible)
+            if not m:
+                continue
+            chemin = os.path.normpath(os.path.join(os.path.dirname(f),
+                                                   m.group(1).replace("%20", " ")))
+            if not os.path.isfile(chemin):
+                continue  # deja signale par verifier_liens
+            try:
+                with open(chemin, "rb") as fh:
+                    brut = fh.read()
+            except OSError:
+                continue
+            if b"\x00" in brut[:8192]:
+                continue
+            n_lignes = brut.count(b"\n") + 1
+            verifies += 1
+            if int(m.group(2)) > n_lignes:
+                problemes.append("%s -> %s (le fichier a %d lignes)"
+                                 % (rel(f), cible, n_lignes))
+    return problemes, verifies
+
+
+def verifier_sigles(tous):
+    """C.3 — un sigle, un developpement : pas de faux, pas d'oubli."""
+    problemes, texte = [], ""
+    for f in tous:
+        if os.path.splitext(f)[1].lower() not in EXTENSIONS_TEXTE:
+            continue
+        if rel(f) == "tools/verifier_depot.py":
+            continue  # ce fichier declare lui-meme les developpements interdits
+        txt = lire(f)
+        texte += "\n" + txt
+        for motif in SIGLES_INTERDITS:
+            for m in motif.finditer(txt):
+                ligne = txt[: m.start()].count("\n") + 1
+                problemes.append("%s:%d — developpement interdit d'un sigle : « %s »"
+                                 % (rel(f), ligne, m.group(0)))
+    for sigle, developpements in sorted(SIGLES_REQUIS.items()):
+        if not any(d in texte for d in developpements):
+            problemes.append("sigle %s : aucun developpement canonique (%s)"
+                             % (sigle, " / ".join(developpements)))
+    return problemes
+
+
 def verifier_affirmations(tous):
     problemes = []
     for f in tous:
@@ -221,6 +321,10 @@ def ecrire_manifeste(tous):
         r = rel(f)
         if r == "MANIFESTE_FICHIERS.sha256":
             continue
+        if r == ".git":
+            # worktree : `.git` y est un *fichier* ; un clone normal a un dossier,
+            # ignore par IGNORE_DIRS. L'inscrire ferait echouer tout clone.
+            continue
         lignes.append("%s  %s" % (sha(f), r))
     with open(MANIFESTE, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(sorted(lignes, key=lambda x: x.split("  ", 1)[1])) + "\n")
@@ -237,7 +341,7 @@ def verifier_manifeste(tous):
         empreinte, chemin = ligne.split("  ", 1)
         attendu[chemin] = empreinte
     problemes = []
-    presents = {rel(f) for f in tous} - {"MANIFESTE_FICHIERS.sha256"}
+    presents = {rel(f) for f in tous} - {"MANIFESTE_FICHIERS.sha256", ".git"}
     for chemin in sorted(presents - set(attendu)):
         problemes.append("fichier non inscrit au manifeste : %s" % chemin)
     for chemin in sorted(set(attendu) - presents):
@@ -267,6 +371,9 @@ def main():
     navigation = verifier_navigation(tous)
     affirmations = verifier_affirmations(tous)
     manifeste = verifier_manifeste(tous)
+    doi, doi_cites = verifier_doi(tous)
+    lignes, lignes_verifiees = verifier_lignes(tous)
+    sigles = verifier_sigles(tous)
 
     blocs = [
         ("Liens internes morts", liens),
@@ -274,6 +381,9 @@ def main():
         ("Copies de déploiement divergentes", copies),
         ("Navigation (atteignabilité, portes d'entrée)", navigation),
         ("Affirmations périmées ou manquantes", affirmations),
+        ("DOI : rôles déclarés", doi),
+        ("Liens `:N` : ligne cible existante", lignes),
+        ("Sigles : développements", sigles),
         ("Manifeste d'empreintes", manifeste),
     ]
 
@@ -282,6 +392,8 @@ def main():
     print("fichiers : %d" % len(tous))
     print("liens    : %d valides avec suffixe `:N` (faux positifs évités)" % avec_ligne)
     print("doublons : %d assumé(s) et identique(s)" % assumés)
+    print("doi      : %d citation(s) contrôlée(s) contre %d rôles déclarés" % (doi_cites, len(DOIS)))
+    print("lignes   : %d lien(s) `:N` vérifié(s) contre la longueur réelle" % lignes_verifiees)
     print("")
     for titre, problemes in blocs:
         etat = "OK" if not problemes else "%d problème(s)" % len(problemes)
