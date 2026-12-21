@@ -1,5 +1,27 @@
 # MTTV-FLP Core — Noyau théorique du Modèle Transductif du Vivant
 
+> **En bref (décembre 2026) — pourquoi ce dépôt existe.**
+> Les architectures multi-agents actuelles s'effondrent par excès d'optimisation : retry storms,
+> boucles infinies, cascades d'erreurs lorsqu'un signal manque ou se contredit. MTTV-FLP Core
+> fournit des briques open-source, sans dépendance et réfutables pour doter un système distribué
+> d'une membrane à hystérésis (**B-Gate**, 79 lignes effectives de C, 0 allocation, 56 à 424 octets
+> d'état selon la variante), d'un frein sans accélérateur (**Opérateur Σ₂ / Active-Silence**),
+> d'une logique tétravalente (**T⁴ / Belnap-Dunn**) et d'un routage par quorum poreux
+> (**MPVR**, −64,9 % d'énergie vs Raft sur 5 nœuds, 100 tours, panne injectée au tour 50).
+>
+> **Tester en 30 secondes :** `python experiments/b_gate_mttv_flp_epreuve.py`
+> — pas de fermeture **8**, réouverture **22**, seuil absolu **0,4025**.
+>
+> **Ce que ce dépôt n'est pas :** une implémentation de référence **conceptuelle**, réfutable,
+> non validée par un benchmark industriel — voir « Portée et limites » plus bas.
+> Chiffres re-dérivables à la main depuis la série de pressions publiée :
+> m₈ = 0,5027 · h₈ = 0,5252 · m₁₀ = 0,5877 · h₁₀ = 0,4529.
+>
+> **Archive citable :** version 1.2.1 (2026-11-01) — DOI de concept
+> [`10.5281/zenodo.20830060`](https://doi.org/10.5281/zenodo.20830060) (pointe vers la dernière
+> version) ; version épinglée [`10.5281/zenodo.23869556`](https://doi.org/10.5281/zenodo.23869556).
+> Code : [`github.com/gaillard111/mttv-flp-core`](https://github.com/gaillard111/mttv-flp-core).
+
 > **Vous arrivez ici par un gist ?** Lisez [`START_HERE.md`](START_HERE.md:1) avant ce fichier :
 > il mène au code en cinq lignes et dit ce que vous pouvez ignorer.
 >
