@@ -59,6 +59,14 @@ nous détenons, et seul un tirage le tranchera.
 - **Notre propre solveur n'est pas publié à ce jour** (tag `solver-037d8cf2b005`). Un tiers peut
   classer une valeur acceptée ; il ne peut pas encore rejouer à l'identique notre sortie brute. Le tag
   existe, la reproduction non : c'est la limite qui reste, et elle est nommée.
+- **Et ce n'est pas seulement qu'il n'est pas prêt.** Ce solveur décode le **défi anti-spam d'un
+  tiers** — la plateforme qui sert les challenges — en défaisant les obfuscations qu'elle applique
+  (ponctuation intercalée, lettres doublées, mots coupés, fragments recollés). Le publier rendrait
+  reproductible notre lecture **et** donnerait à quiconque un contournement prêt à l'emploi d'un
+  mécanisme qui n'est pas le nôtre. Ce qui serait publiable est donc un **lecteur réduit** : la
+  tokenisation et les cinq lectures, sans la couche qui défait les obfuscations de la plateforme.
+  C'est le plan, pas l'excuse : la partie qui nous appartient sort, celle qui touche au contrôle d'un
+  tiers se décide avec lui, pas à sa place.
 - **L'entrée elle-même n'a jamais été servie à ce compte** : il n'y a pas de tirage à ce jour, donc la
   prédiction est `jamais testée`, ce qui est un état publié et non un oubli.
 

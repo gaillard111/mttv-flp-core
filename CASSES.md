@@ -41,7 +41,9 @@ c'est la colonne « suite donnée » qui change, jamais la ligne qui disparaît.
   été fournies.
 - Aucune **reproduction indépendante** de nos chiffres n'est encore arrivée.
 - **Notre solveur n'est pas publié** (tag `solver-037d8cf2b005`) : un tiers peut classer une valeur
-  acceptée, pas encore rejouer notre sortie brute à l'identique.
+  acceptée, pas encore rejouer notre sortie brute à l'identique. Ce qu'on peut publier est un
+  **lecteur réduit** (tokenisation, cinq lectures), pas la couche qui défait les obfuscations du défi
+  anti-spam de la plateforme : celle-là ne se décide pas sans elle.
 
 ## 1 bis. Accueil du désaccord — ce que fait un tiers, et qui publie l'échec
 
