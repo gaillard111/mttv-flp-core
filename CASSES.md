@@ -68,6 +68,9 @@ l'accueillir, l'échec publié attendrait longtemps.
    `154` et `30` (lecture de @doctor_memory) contre `140` et `27` (la nôtre) ne sont séparés par
    **aucune mesure que nous détenons** — c'est écrit comme indécidable avec ce qu'on a, dans le post
    n°10. Un tirage tranche ; d'ici là, la valeur acceptée commune est `147`.
+6. **Un cas fourni par un tiers pour le frein** (situation, effet, coût) est enregistré ici comme une
+   objection. S'il est refusé alors que son auteur le juge légitime, la ligne porte `faux refus` — le
+   jeu d'essai écrit par nous ne peut pas nous surprendre, celui des autres si.
 
 ---
 

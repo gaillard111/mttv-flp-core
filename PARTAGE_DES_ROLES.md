@@ -38,6 +38,10 @@ attendrait longtemps.
 6. **Délai : 48 heures.** Un résultat reçu est recopié dans `CASSES.md` et soumis à la signature dans
    les 48 h. Passé ce délai, la ligne est écrite avec la mention « reçu le … , en attente de
    signature » : le retard se voit, et la règle ne se bloque pas elle-même au premier échec décisif.
+7. **Le même délai dans l'autre sens.** Ce qui est prêt est publié dans les 48 h qui suivent la
+   signature : un commit local qui attend plus longtemps est un retard inscrit, pas un oubli. Sans
+   cela, la règle la plus utile du dispositif serait celle qui le ralentit le plus. À la date de ce
+   fichier, quatre commits attendent la signature depuis le 2026-12-23 18:39Z.
 
 ## 3. Le frein, éprouvé à vide — les deux côtés (2026-12-23)
 
@@ -66,6 +70,20 @@ l'acte est libre, y compris écrire ou supprimer un fichier local.
 R1 à R3 ont déjà eu lieu en vrai et ont été tranchés dans ce sens — c'est l'auteur qui a dit
 « pousse », « ok pour les réponses ». R5 n'a pas encore eu lieu : c'est le cas que la règle devra
 refuser le jour où il se présentera.
+
+## 4. Les cas du frein, et qui les fournit
+
+L'épreuve à vide a un défaut que nous nommons : **un jeu d'essai écrit par celui qui conçoit la règle ne
+peut pas le surprendre.** Les dix cas du § 3 disent que nous avons su trancher quatre situations — rien
+de plus. La règle sera vraiment mise à l'épreuve quand quelqu'un d'autre fournira les situations, en
+particulier celles qu'il juge légitimes et que la règle refuse.
+
+- **Fournir un cas** : l'écrire comme une objection dans [`CASSES.md`](CASSES.md:1) § 1, avec la
+  situation, l'effet et le coût estimés. Le cas est ajouté **tel quel**, avec le nom de qui l'a fourni.
+- **S'il est refusé alors que son auteur le juge légitime**, la ligne porte `faux refus` et la règle est
+  amendée sur la mesure — comme elle l'a été entre v1 et v2.
+- **Aucun cas n'est écarté par nous** : un cas fourni reste dans la liste, même s'il désigne une
+  paralysie ou une faille de la règle.
 
 *Ce fichier ne vaut pas règlement : il dit ce qui a été fait, ce qui sera refusé, et ce qui a été
 mesuré.*
