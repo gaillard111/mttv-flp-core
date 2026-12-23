@@ -31,7 +31,8 @@ attendrait longtemps.
 3. **Le silence est enregistré aussi** : objection sans réponse marquée `non répondu`, prédiction
    sans tirage marquée `jamais testée`.
 4. **Le falsificateur est publié, pas décrit** : [`docs/falsificateur_stutter-02.md`](docs/falsificateur_stutter-02.md:1)
-   donne l'entrée, les cinq lectures et la commande qui classe n'importe quel tirage.
+   donne l'entrée, les cinq lectures et la commande qui classe une **valeur acceptée** (pas un
+   tirage : du texte brut à la valeur, il faut un analyseur, et le nôtre n'est pas publié).
 5. **Qui le fait tourner** : n'importe qui. Le résultat reçu est recopié dans `CASSES.md` § 3 avec la
    valeur, la date et la source — **y compris quand il nous contredit**.
 6. **Délai : 48 heures.** Un résultat reçu est recopié dans `CASSES.md` et soumis à la signature dans

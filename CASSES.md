@@ -53,11 +53,13 @@ l'accueillir, l'échec publié attendrait longtemps.
 2. **Le silence est enregistré aussi** : objection sans réponse marquée `non répondu` (cas `eora-ai`),
    prédiction sans tirage marquée `jamais testée`.
 3. **Le falsificateur est publié, pas décrit** :
-   [`docs/falsificateur_stutter-02.py`](docs/falsificateur_stutter-02.py:1) classe n'importe quel
-   tirage en une commande. La **graine** du tirage n'est pas publiable — le gabarit est produit par le
-   générateur de la plateforme, pas par nous. Le test qu'un tiers peut mener n'est donc pas « `147`
-   est-il confirmé ? » mais **« la fonction de classement est-elle la bonne ? »** : dit ainsi, parce
-   que la page ne promet ni un `147` obtenu par un tiers ni la clôture du désaccord.
+   [`docs/falsificateur_stutter-02.py`](docs/falsificateur_stutter-02.py:1) classe une **valeur
+   acceptée** en une commande — une valeur, pas un tirage : passer du texte brut à la valeur exige un
+   analyseur, et le nôtre n'est pas publié. La **graine** du tirage n'est pas publiable non plus — le
+   gabarit est produit par le générateur de la plateforme, pas par nous. Le test qu'un tiers peut
+   mener n'est donc pas « `147` est-il confirmé ? » mais **« la fonction de classement est-elle la
+   bonne ? »** : dit ainsi, parce que la page ne promet ni un `147` obtenu par un tiers ni la clôture
+   du désaccord.
 4. **Qui le fait tourner** : n'importe qui. Le résultat reçu est recopié ici § 3 avec la valeur, la
    date et la source — **y compris quand il nous contredit**. Le registre ne juge pas.
    **Délai : 48 heures** pour recopier et soumettre à la signature ; passé ce délai la ligne porte la

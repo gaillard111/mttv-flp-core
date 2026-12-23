@@ -31,6 +31,11 @@ python docs/falsificateur_stutter-02.py 999     → hors du jeu publie ; REFUTAT
 Toute autre valeur que les cinq attendues **réfute la liste elle-même** — une sixième lecture existe
 alors, et c'est un résultat.
 
+**Ce que la commande prend en entrée est une valeur acceptée, pas un tirage.** Passer du texte brut
+servi à la valeur demandée exige un analyseur — le nôtre (tag `solver-037d8cf2b005`) n'est pas publié.
+Un tiers qui reçoit un tirage sans sa valeur ne peut donc rien classer : c'est la limite dure, et elle
+est dite ici plutôt que découverte plus tard.
+
 ## Ce que le test est, et ce qu'il n'est pas
 
 **Sans la graine du tirage, personne ne peut vérifier `147`.** Le gabarit est produit par le générateur
