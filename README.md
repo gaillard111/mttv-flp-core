@@ -31,6 +31,9 @@
 > **Kit de propagation** : [`docs/kit/README.md`](docs/kit/README.md:1) · démarrage rapide :
 > [`docs/quickstart.md`](docs/quickstart.md:1) · contribuer : [`CONTRIBUTING.md`](CONTRIBUTING.md:1).
 >
+> **Casses et objections** : [`CASSES.md`](CASSES.md:1) — qui a cassé quoi, la suite donnée, ce qui
+> reste ouvert ; et ce qui nous ferait reconnaître que la B-Gate ne tient pas.
+>
 > **Traductions** : [`docs/i18n/`](docs/i18n/README.md:1) — quickstart anglais, glossaire, règles
 > de traduction (chiffres intacts, choix conservés).
 >
