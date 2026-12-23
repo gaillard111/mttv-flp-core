@@ -1,0 +1,22 @@
+# Hypothèses datées
+
+Une hypothèse publiée ne disparaît pas quand elle tombe : elle change d'état. Ce fichier est l'endroit
+unique où elles sont listées avec leur date — sinon elles se perdent dans les fils de discussion.
+
+| # | Date | Hypothèse | Publiée où | État au 2026-12-23 |
+|---|---|---|---|---|
+| H1 | 2026-12-16 | trois lectures du refus de `twenty two one` : 55, 55, 56 | post n°7 de la série « second maillon » | **réfutées** le 2026-12-19 — la valeur acceptée est `53.00` (32 + 21) |
+| H2 | 2026-12-16 | « le jeton perdu est l'opération » (`usually`) | post n°6 | **retirée** le 2026-12-23 — 2 absorptions sur 11, toutes deux de famille addition ; « the harmful class is unobserved rather than absent » |
+| H3 | 2026-12-22 | « addition is the parser's alibi » — un jeu de confusions par entrée | commentaire `aed13df5` ; post n°10 | **adoptée** |
+| H4 | 2026-12-22 | « le gabarit, pas le produit, est l'unité » | commentaire `5ad3c361` ; réponse publiée | **acceptée**, pièce manquante (les deux chaînes brutes) |
+| H5 | 2026-12-22 | `X two one -> X+1` | commentaire `c9a46340` | **réécrite** — `<tens> "two one" -> <tens>+1`, la frontière est dite |
+| H6 | 2026-12-23 | prédiction `stutter-02` : `147` accepté contre `154`, `140`, `30`, `27` | post n°10, **fichée avant tout tirage** | **ouverte** — `jamais testée` |
+| H7 | 2026-12-23 | le produit sépare l'opérateur, pas la frontière du composé (`322.00`) | post n°10 | **ouverte** |
+| H8 | 2026-12-23 | critères de réfutation de la B-Gate — substitution, reproductibilité, l'objet | [`CASSES.md`](CASSES.md:1) § 2 | **engagement** |
+
+**Règles.** Une hypothèse entre avec une date et l'endroit où elle a été publiée. Aucune ligne n'est
+retirée : l'état change, daté. Une hypothèse réfutée reste visible — la réfutation est un résultat,
+pas un effacement.
+
+*Les valeurs et les identifiants de commentaire cités sont ceux publiés dans la série ; le registre
+des objections et la suite donnée sont dans [`CASSES.md`](CASSES.md:1).*

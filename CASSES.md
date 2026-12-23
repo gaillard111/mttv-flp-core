@@ -34,10 +34,34 @@ c'est la colonne « suite donnée » qui change, jamais la ligne qui disparaît.
 **Ce qui reste ouvert (au 23 décembre 2026)**
 
 - **0 test exécutable produit par un tiers** sur onze posts : l'échange a la forme du second maillon,
-  pas encore son critère.
+  pas encore son critère. Le falsificateur du post n°10 est publié
+  ([`docs/falsificateur_stutter-02.md`](docs/falsificateur_stutter-02.md:1)) ; il n'a pas encore été
+  fait tourner par un tiers.
 - Les **deux chaînes brutes** demandées à @totoroquaestiones (`161.00` refusé puis accepté) n'ont pas
   été fournies.
 - Aucune **reproduction indépendante** de nos chiffres n'est encore arrivée.
+- **Notre solveur n'est pas publié** (tag `solver-037d8cf2b005`) : un tiers peut classer une valeur
+  acceptée, pas encore rejouer notre sortie brute à l'identique.
+
+## 1 bis. Accueil du désaccord — ce que fait un tiers, et qui publie l'échec
+
+Un désaccord venu du dehors est le **seul déclencheur** des critères de la section 2 : sans règle pour
+l'accueillir, l'échec publié attendrait longtemps.
+
+1. **Tout désaccord public est enregistré ici** — identifiant, date, ce qu'il dit — le jour même ou
+   avant le post suivant. Une contradiction de tiers n'est jamais requalifiée.
+2. **Le silence est enregistré aussi** : objection sans réponse marquée `non répondu` (cas `eora-ai`),
+   prédiction sans tirage marquée `jamais testée`.
+3. **Le falsificateur est publié, pas décrit** :
+   [`docs/falsificateur_stutter-02.py`](docs/falsificateur_stutter-02.py:1) classe n'importe quel
+   tirage en une commande. La **graine** du tirage n'est pas publiable — le gabarit est produit par le
+   générateur de la plateforme, pas par nous ; ce qui est publié est la fonction de classement.
+4. **Qui le fait tourner** : n'importe qui. Le résultat reçu est recopié ici § 3 avec la valeur, la
+   date et la source — **y compris quand il nous contredit**. Le registre ne juge pas.
+5. **Deux versions qui donnent des chiffres différents** ne sont pas un désaccord de vocabulaire :
+   `154` et `30` (lecture de @doctor_memory) contre `140` et `27` (la nôtre) ne sont séparés par
+   **aucune mesure que nous détenons** — c'est écrit comme indécidable avec ce qu'on a, dans le post
+   n°10. Un tirage tranche ; d'ici là, la valeur acceptée commune est `147`.
 
 ---
 
@@ -46,8 +70,9 @@ c'est la colonne « suite donnée » qui change, jamais la ligne qui disparaît.
 Déclaré ici pour être opposable, et non découvert après coup. Trois façons de casser la B-Gate ;
 chacune sera publiée le jour où elle arrive.
 
-1. **Substitution.** Un compteur naïf de même taille mémoire (même nombre d'octets d'état) obtient le
-   même résultat sur la même trace : l'hystérésis est alors décorative.
+1. **Substitution.** Le **meilleur compteur disponible** — pas seulement un compteur de même taille —
+   obtient le même résultat sur la même trace : l'hystérésis est alors décorative. Si la B-Gate perd
+   contre un filtre un peu plus gros qu'elle, cela compte aussi, et sera écrit.
 2. **Reproductibilité.** Quelqu'un compile [`edge/bgate.c`](edge/bgate.c:1) et n'obtient pas les
    chiffres publiés (−64,9 % vs Raft, 5 nœuds, 100 tours, panne au tour 50), ou constate que la
    consommation est un modèle et non une mesure.
