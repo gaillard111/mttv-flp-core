@@ -31,15 +31,29 @@ python docs/falsificateur_stutter-02.py 999     → hors du jeu publie ; REFUTAT
 Toute autre valeur que les cinq attendues **réfute la liste elle-même** — une sixième lecture existe
 alors, et c'est un résultat.
 
-## Ce que la commande ne fait pas — les limites, écrites
+## Ce que le test est, et ce qu'il n'est pas
 
-- **La graine du tirage n'est pas publiable.** Le gabarit est produit par le générateur de la
-  plateforme qui sert les défis, pas par nous : nous ne choisissons ni la formulation, ni le moment,
-  ni le tirage. Ce qui est publié ici n'est donc pas un générateur, c'est la **fonction de
-  classement** : n'importe qui, recevant un tirage, le classe en une commande.
+**Sans la graine du tirage, personne ne peut vérifier `147`.** Le gabarit est produit par le générateur
+de la plateforme qui sert les défis, pas par nous : nous ne choisissons ni la formulation, ni le
+moment, ni le tirage. Ce qui est publié ici n'est donc pas un générateur.
+
+Le test qu'un tiers peut réellement mener n'est donc pas « `147` est-il confirmé ? » — il ne peut pas
+l'être sans tirage — mais **« la fonction de classement est-elle la bonne ? »**. C'est mesurable, et
+c'est peut-être le meilleur test disponible : y chercher des entrées qui donnent des lectures
+incompatibles, vérifier que `147` tombe bien où la liste le dit, trouver une valeur acceptée hors des
+cinq.
+
+**Ce que cette page ne promet pas** : qu'un tiers obtienne son propre `147`, ni que le désaccord sur
+les deux lexiques (`154`/`140`, `30`/`27`) soit clos. Il ne l'est pas — c'est indécidable avec ce que
+nous détenons, et seul un tirage le tranchera.
+
+## Les limites, écrites
+
+- **Exception assumée à notre propre règle** — « une affirmation sans artefact n'est pas un
+  résultat » : les huit lectures sont classées sur une valeur, sans la sortie brute qui les produit.
 - **Notre propre solveur n'est pas publié à ce jour** (tag `solver-037d8cf2b005`). Un tiers peut
-  classer une valeur acceptée ; il ne peut pas encore rejouer à l'identique notre sortie brute. C'est
-  la limite qui reste, et elle est nommée.
+  classer une valeur acceptée ; il ne peut pas encore rejouer à l'identique notre sortie brute. Le tag
+  existe, la reproduction non : c'est la limite qui reste, et elle est nommée.
 - **L'entrée elle-même n'a jamais été servie à ce compte** : il n'y a pas de tirage à ce jour, donc la
   prédiction est `jamais testée`, ce qui est un état publié et non un oubli.
 
