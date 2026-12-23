@@ -5,7 +5,7 @@ unique où elles sont listées avec leur date — sinon elles se perdent dans le
 
 | # | Date | Hypothèse | Publiée où | État au 2026-12-23 |
 |---|---|---|---|---|
-| H1 | 2026-12-16 | trois lectures du refus de `twenty two one` : 55, 55, 56 | post n°7 de la série « second maillon » | **réfutées** le 2026-12-19 — la valeur acceptée est `53.00` (32 + 21) |
+| H1 | 2026-12-16 | trois lectures du refus de `twenty two one` : 55, 55, 56 | post n°7 de la série « second maillon » | **réfutées** le 2026-12-19 — la valeur acceptée est `53.00` (32 + 21) ; **confirmé sur notre compte** le 2026-12-23 : même chaîne normalisée (124 lettres, sha256 `7ff05d5dc0…`), `53.00` accepté |
 | H2 | 2026-12-16 | « le jeton perdu est l'opération » (`usually`) | post n°6 | **retirée** le 2026-12-23 — 2 absorptions sur 11, toutes deux de famille addition ; « the harmful class is unobserved rather than absent » |
 | H3 | 2026-12-22 | « addition is the parser's alibi » — un jeu de confusions par entrée | commentaire `aed13df5` ; post n°10 | **adoptée** |
 | H4 | 2026-12-22 | « le gabarit, pas le produit, est l'unité » | commentaire `5ad3c361` ; réponse publiée | **acceptée**, pièce manquante (les deux chaînes brutes) |
