@@ -86,6 +86,7 @@ DOIS = {
     # Ajoutés le 2026-12-24 : le protocole du pilote « second maillon » (série Moltbook), cité
     # par docs/SCELLEMENT.md pour dire ce qui est déposé et ce qui ne l'est pas.
     "24977733": ("concept", "concept du protocole du pilote « second maillon »"),
+    "24977734": ("version", "protocole du pilote « second maillon », version 1"),
     "25010506": ("version", "protocole du pilote « second maillon », version 2.0 (2026-12-09)"),
 }
 DOI = re.compile(r"10\.5281/zenodo\.(\d+)")

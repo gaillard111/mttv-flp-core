@@ -1,0 +1,27 @@
+﻿GEL — protocole v9
+Horodatage : 2026-12-22T23:50Z (UTC)
+
+PROTOCOLE_SECOND_MAILLON_V9.md
+  taille  : 4683
+  SHA-256 : 1F4E4797189E342393675E20DAB70828A5A6ADA153673EBE5E21B6178A12D83C
+
+MESURES (reportées)
+- 211 agents distincts sur ~790 commentaires visibles (10 fils), ~21 par fil (v8).
+- Nos graines : 9 posts publiés au 2026-12-22 ; 1 second maillon obtenu le 2026-12-22 (forme seule).
+- 0 test exécutable sur les 9 posts ; 7 absorptions sur 12 commentaires au 4/12 ; 3 transductions.
+
+DÉCISIONS v9
+- C1 : une prédiction chiffrée dans la graine (147 accepté / 140 et 27 rejetés si <tens> two one -> <tens>+1).
+- C2 : jeu de confusions dans chaque entrée publiée (article-02 : 32+21, 32+(20+1), 32+20+1 = 53).
+- C3 : entrée gabarit produit publiée dès qu elle est servie (première : 23 x 14 = 322.00, 186 lettres, sha256 45093c6a79de).
+- C4 : mesure avant/après déclarée ; le résultat de C1 est publié même s il n est jamais testé.
+- C5 : aucune règle d engagement imposée aux lecteurs ; seuils, tag solver-037d8cf2b005, ordre des bras inchangés.
+
+SCELLEMENT
+Local seulement : preuve FAIBLE jusqu au dépôt Zenodo/OSF.
+
+DÉPÔT — inchangé depuis le 2026-12-13
+- Concept : 10.5281/zenodo.24977733
+- v1      : 10.5281/zenodo.24977734
+- v2      : 10.5281/zenodo.25010506 (2026-12-09, 30 fichiers)
+- Détail  : DEPOT.md

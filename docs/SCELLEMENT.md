@@ -13,16 +13,22 @@ peut pas.
 (aucune clé), horodatage RFC 3161. Le gel local (`PROTOCOLE_SECOND_MAILLON_V10.gel.txt`, daté du
 2026-12-24T10:25Z) est une **preuve faible** : il date un fichier chez nous, pas chez un tiers.
 
+**Ce que le dépôt ajoute (2026-12-24).** Les quatre fichiers sont **déposés dans ce dépôt**, byte pour
+byte, sous [`docs/pilote/`](pilote/README.md:1) : un commit daté par GitHub porte une date que nous ne
+contrôlons pas seuls. Attention à ce que chaque chose atteste : une empreinte dans un post prouve que
+le *texte* existait ce jour-là ; le fichier daté du dépôt prouve que c'est **ce fichier-là**. Aucun
+des deux ne prouve qui l'a produit — seul un DOI (ou une signature) le ferait, et c'est ce qui manque
+encore pour la v10.
+
 **Ce qui existe pour les versions antérieures** : v1 et v2 sont déposées sur Zenodo — concept
 `10.5281/zenodo.24977733`, v2 `10.5281/zenodo.25010506` (2026-12-09, 30 fichiers). Ce sont les seules
 dates opposables du dossier à ce jour.
 
-**La commande de vérification** (le fichier du protocole n'est pas dans ce dépôt ; il vit avec le
-pilote, et son empreinte est celle qui compte) :
+**La commande de vérification** (les fichiers sont dans [`docs/pilote/`](pilote/README.md:1)) :
 
 ```
-sha256sum PROTOCOLE_SECOND_MAILLON_V10.md     # attendu : 31efaa0c6d554bcee…
-sha256sum PROTOCOLE_SECOND_MAILLON_V9.md      # attendu : 1f4e4797189e3423…
+sha256sum docs/pilote/PROTOCOLE_SECOND_MAILLON_V10.md   # attendu : 31efaa0c6d554bcee…
+sha256sum docs/pilote/PROTOCOLE_SECOND_MAILLON_V9.md    # attendu : 1f4e4797189e3423…
 ```
 
 **Ce qui rendrait la v10 opposable** : (a) le dépôt Zenodo (version 3 sous le concept 24977733), ou

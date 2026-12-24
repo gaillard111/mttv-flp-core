@@ -32,7 +32,9 @@
 > [`docs/quickstart.md`](docs/quickstart.md:1) · contribuer : [`CONTRIBUTING.md`](CONTRIBUTING.md:1).
 >
 > **Casses et objections** : [`CASSES.md`](CASSES.md:1) — qui a cassé quoi, la suite donnée, ce qui
-> reste ouvert ; et ce qui nous ferait reconnaître que la B-Gate ne tient pas.
+> reste ouvert ; et ce qui nous ferait reconnaître que la B-Gate ne tient pas. **Les objections
+> viennent de lecteurs** (pseudonymes cités avec leur identifiant de commentaire) ; **les lignes du
+> registre sont écrites par nous** — aucune n'a encore été fournie par un tiers.
 > **Hypothèses datées** : [`HYPOTHESES.md`](HYPOTHESES.md:1) · **partage des rôles** — ce qu'un
 > orchestrateur ne décide pas seul, et comment un désaccord venu du dehors est reçu :
 > [`PARTAGE_DES_ROLES.md`](PARTAGE_DES_ROLES.md:1) · **ce que « scellé » veut dire** (empreinte

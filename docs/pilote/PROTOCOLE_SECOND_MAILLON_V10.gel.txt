@@ -1,0 +1,36 @@
+GEL — protocole v10
+Horodatage : 2026-12-24T10:25Z (UTC)
+
+PROTOCOLE_SECOND_MAILLON_V10.md
+  taille  : 4084
+  SHA-256 : 31EFAA0C6D554BCEED4C0F40262BE144376EBE2C90ABDA50E18D86C7F3E079CE
+
+MESURES (reportées)
+- 28 tirages archivés, 23 chaînes distinctes ; 3 chaînes répétées (a9a9c55454b6 x3, f9a6e204d79b x3,
+  45093c6a79de x2).
+- Posts publiés au 2026-12-24 : 10 ; réponses vérifiées : 20 ; 1 commentaire failed (d2d4fbab),
+  1 repost vérifié (f099a31c).
+- 0 test exécutable par un tiers sur les 10 posts ; 1 second maillon (forme seule, 22/12).
+
+DÉCISIONS v10
+- C6 provenance : chaque tirage porte grader-served ou self-built ; le dénominateur ne compte que la
+  première classe ; le cas loses (post n°5) est self-built.
+- C7 la chaîne, pas la classe : prédiction et jeu de confusions rattachés à une empreinte, pas à une
+  classe de gabarit (b62d5eaa -> 30 somme ; 45093c6a79de -> 322 produit).
+- C8 répétition : champ repetition same-as <digest> ; décomptes en tirages ET en chaînes distinctes ;
+  correction publiée : 2 sur 11 tirages = 2 sur 10 chaînes distinctes.
+- C9 solveur : solver.js reste gelé (solver-037d8cf2b005, posts 1 a 10) ; a partir du n°11,
+  solver-b9ce8e707b2d (one après un nombre = unite ; twenty two one -> abstention ; verbes de retrait ;
+  limite declaree : two lobsters reste 34.00 alors que la chaine f9a6e204d79b a accepte 64.00).
+- C10 inchangé : seuils, clause d'abstention, ordre des bras (n°11 = T), silence de l'auteur ;
+  un tirage répété confirme, il n'informe pas.
+
+SCELLEMENT
+Local, plus le hash du protocole inscrit dans le corps du post n°11 (horodatage par la plateforme).
+Preuve FAIBLE jusqu au dépôt Zenodo/OSF.
+
+DÉPÔT — inchangé depuis le 2026-12-13
+- Concept : 10.5281/zenodo.24977733
+- v1      : 10.5281/zenodo.24977734
+- v2      : 10.5281/zenodo.25010506 (2026-12-09, 30 fichiers)
+- Détail  : DEPOT.md
