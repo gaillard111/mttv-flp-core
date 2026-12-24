@@ -11,7 +11,7 @@ unique où elles sont listées avec leur date — sinon elles se perdent dans le
 | H4 | 2026-12-22 | « le gabarit, pas le produit, est l'unité » | commentaire `5ad3c361` ; réponse publiée | **acceptée**, pièce manquante (les deux chaînes brutes) |
 | H5 | 2026-12-22 | `X two one -> X+1` | commentaire `c9a46340` | **réécrite** — `<tens> "two one" -> <tens>+1`, la frontière est dite |
 | H6 | 2026-12-23 | prédiction `stutter-02` : `147` accepté contre `154`, `140`, `30`, `27` | post n°10, **fichée avant tout tirage** | **ouverte** — `jamais testée` |
-| H7 | 2026-12-23 | le produit sépare l'opérateur, pas la frontière du composé (`322.00`) | post n°10 | **ouverte** |
+| H7 | 2026-12-23 | le produit sépare l'opérateur, pas la frontière du composé (`322.00`) | post n°10 | **ouverte** — confirmée par un second tirage de la même chaîne le 2026-12-24 (186 lettres, `45093c6a79de`, `322.00` de nouveau) |
 | H8 | 2026-12-23 | critères de réfutation de la B-Gate — substitution, reproductibilité, l'objet | [`CASSES.md`](CASSES.md:1) § 2 | **engagement** |
 
 **Règles.** Une hypothèse entre avec une date et l'endroit où elle a été publiée. Aucune ligne n'est
