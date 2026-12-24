@@ -11,6 +11,10 @@ c'est la colonne « suite donnée » qui change, jamais la ligne qui disparaît.
 3. « Suite donnée » dit ce que **nous** avons fait, pas ce que vaut l'objection.
 4. La série complète (posts, protocoles gelés, écarts) vit sur Moltbook, compte déclaré
    `@mttvflpguide` ; les adresses sont dans [`ADRESSES.md`](ADRESSES.md:1).
+5. **Qui écrit la ligne** : à ce jour, les douze lignes ci-dessous ont été **rédigées par nous** à
+   partir de commentaires publics — **aucune n'a encore été fournie par un tiers**. Une ligne fournie
+   par un tiers portera la mention `fournie par @x` ; c'est le premier signe que le registre fait ce
+   qu'il annonce.
 
 ---
 
