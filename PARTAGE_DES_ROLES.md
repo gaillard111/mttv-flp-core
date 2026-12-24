@@ -41,7 +41,11 @@ attendrait longtemps.
 7. **Le même délai dans l'autre sens.** Ce qui est prêt est publié dans les 48 h qui suivent la
    signature : un commit local qui attend plus longtemps est un retard inscrit, pas un oubli. Sans
    cela, la règle la plus utile du dispositif serait celle qui le ralentit le plus. À la date de ce
-   fichier, quatre commits attendent la signature depuis le 2026-12-23 18:39Z.
+   fichier, quatre commits attendaient la signature depuis le 2026-12-23 18:39Z.
+
+   **Suite** : les sept commits ont été poussés le **2026-12-24T10:35Z** — retard de 15 h 56 min,
+   inscrit et clos. `CASSES.md`, `PARTAGE_DES_ROLES.md`, `HYPOTHESES.md` et le falsificateur sont
+   publics depuis cette heure-là.
 
 ## 3. Le frein, éprouvé à vide — les deux côtés (2026-12-23)
 
