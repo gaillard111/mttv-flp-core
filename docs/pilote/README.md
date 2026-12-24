@@ -20,6 +20,11 @@ dépôt daté prouve que c'est **ce fichier-là**. Les deux ensemble valent un s
 Zenodo des versions antérieures (concept `10.5281/zenodo.24977733`, v2 `10.5281/zenodo.25010506`,
 2026-12-09). Le dépôt de la v10 sur Zenodo reste à faire — voir [`../SCELLEMENT.md`](../SCELLEMENT.md:1).
 
+**Un incident, consigné** : au premier commit, git a converti les fins de ligne (CRLF → LF) et la v10
+déposée a fait 4 017 octets au lieu de 4 084 — l'empreinte publiée ne correspondait plus au fichier du
+dépôt. C'est exactement ce que l'empreinte ne prouve pas toute seule. Corrigé par `.gitattributes`
+(`docs/pilote/* -text`) : les blobs déposés sont désormais **les octets** des protocoles.
+
 ## Vérification
 
 ```

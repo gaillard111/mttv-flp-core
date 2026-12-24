@@ -1,0 +1,4 @@
+# Les protocoles gelés sont déposés OCTET POUR OCTET : leur empreinte SHA-256 est publiée
+# dans un post et dans docs/pilote/README.md. Toute normalisation de fin de ligne la casserait.
+# (Constaté le 2026-12-24 : git avait converti CRLF -> LF au commit, 4 084 -> 4 017 octets.)
+docs/pilote/* -text
