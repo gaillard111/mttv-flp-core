@@ -83,6 +83,10 @@ DOIS = {
     "17940302": ("version", "version 1 du premier dépôt"),
     "18517387": ("autre", "Benchmark Ultime / IGIC (2025)"),
     "21414425": ("autre", "SOPH-IA v2.0, teaser"),
+    # Ajoutés le 2026-12-24 : le protocole du pilote « second maillon » (série Moltbook), cité
+    # par docs/SCELLEMENT.md pour dire ce qui est déposé et ce qui ne l'est pas.
+    "24977733": ("concept", "concept du protocole du pilote « second maillon »"),
+    "25010506": ("version", "protocole du pilote « second maillon », version 2.0 (2026-12-09)"),
 }
 DOI = re.compile(r"10\.5281/zenodo\.(\d+)")
 
