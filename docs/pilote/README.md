@@ -16,9 +16,10 @@ byte près. Ils sont ici pour une seule raison : **leur date**.
 Une empreinte dans le corps d'un post prouve que le *texte* existait ce jour-là ; un fichier dans un
 dépôt daté prouve que c'est **ce fichier-là**. Les deux ensemble valent un scellement faible.
 
-**Ce qu'il n'apporte pas** : un DOI. Les seules dates opposables fortes du dossier restent les dépôts
-Zenodo des versions antérieures (concept `10.5281/zenodo.24977733`, v2 `10.5281/zenodo.25010506`,
-2026-12-09). Le dépôt de la v10 sur Zenodo reste à faire — voir [`../SCELLEMENT.md`](../SCELLEMENT.md:1).
+**Ce qu'il n'apporte pas** : un DOI — mais le DOI existe depuis le 2026-12-25, hors de ce dépôt :
+Zenodo, concept `10.5281/zenodo.24977733`, **version 3.0 `10.5281/zenodo.25643187`** (6 fichiers :
+les quatre protocoles ci-dessous, `TABLE_CHAINES.md`, `CASSES.md`). Voir
+[`../SCELLEMENT.md`](../SCELLEMENT.md:1).
 
 **Un incident, consigné** : au premier commit, git a converti les fins de ligne (CRLF → LF) et la v10
 déposée a fait 4 017 octets au lieu de 4 084 — l'empreinte publiée ne correspondait plus au fichier du

@@ -88,6 +88,7 @@ DOIS = {
     "24977733": ("concept", "concept du protocole du pilote « second maillon »"),
     "24977734": ("version", "protocole du pilote « second maillon », version 1"),
     "25010506": ("version", "protocole du pilote « second maillon », version 2.0 (2026-12-09)"),
+    "25643187": ("version", "protocole du pilote « second maillon », version 3.0 = v10 (2026-12-25, 6 fichiers)"),
 }
 DOI = re.compile(r"10\.5281/zenodo\.(\d+)")
 
