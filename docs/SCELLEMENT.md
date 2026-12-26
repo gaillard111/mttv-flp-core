@@ -26,6 +26,14 @@ v2 `10.5281/zenodo.25010506` (2026-12-09, 30 fichiers, protocoles v2 à v8) ; **
 `TABLE_CHAINES.md`, `CASSES.md`)**. Chaque version porte son propre jeu de fichiers : les 30 fichiers
 de la v2 restent attachés au record v2, sous le même concept.
 
+**Ne pas confondre deux séries distinctes.** Le **noyau** MTTV-FLP Core a son propre DOI de concept,
+`10.5281/zenodo.20830060` ; sa version courante est la **1.2.1** (`10.5281/zenodo.23869556`,
+2026-11-01, un fichier) — mesure par l'API le 2026-12-26 : le concept `20830060` résout toujours sur
+`23869556`. Le **pilote « second maillon »** est une série **à part** : concept `24977733`, version
+`3.0` = `25643187`. Les deux archives ne se recouvrent pas ; `tools/verifier_depot.py` les déclare
+comme rôles distincts. Dépôt public des deux : <https://github.com/gaillard111/mttv-flp-core>
+(`mttv-bench` est le nom de notre branche de travail locale, poussée sur la branche `main`).
+
 **La commande de vérification** (les fichiers sont dans [`docs/pilote/`](pilote/README.md:1)) :
 
 ```
