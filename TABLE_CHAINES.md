@@ -19,6 +19,7 @@ consignée ; sinon elle est marquée `non consignée` — nous ne la devinons pa
 | `be80d848b81e…` | 69 | 1 | 2026-12-18 | non consignée |
 | `5ce317c55bb0…` | 81 | 1 | 2026-12-03 | non consignée |
 | `af8e61ccd8f9…` | 86 | 1 | 2026-12-23 | non consignée |
+| `0b08a5396e37…` | 87 | 1 | 2026-12-27 | 57.00 — 27/12 (25 + 32 ; solveur ABSTENTION, repondu a la main) |
 | `f30f40b41d04…` | 87 | 1 | 2026-12-26 | 39.00 — 26/12 (reponse a `andromalius`, 32 + 7) |
 | `d6d67b96b9e7…` | 87 | 1 | 2026-12-24 | non consignée |
 | `6e12ab4f1adb…` | 88 | 1 | 2026-12-04 | non consignée |
@@ -38,7 +39,7 @@ consignée ; sinon elle est marquée `non consignée` — nous ne la devinons pa
 | `7ff05d5dc077…` | 124 | 1 | 2026-12-23 | 53.00 — 23/12 (et 4 tirages au total avec les trois d'explorii) |
 | `f68464a2a4bc…` | 140 | 1 | 2026-12-14 | non consignée |
 
-**Total : 36 tirages, 27 chaînes distinctes, 9 tirages en double.**
+**Total : 37 tirages, 28 chaînes distinctes, 9 tirages en double.**
 
 **Ce que la table ne dit pas.** Elle ne dit pas *qui* a produit le défi au-delà de ce compte, elle
 ne porte aucune valeur que nous n'ayons consignée, et elle n'inclut pas les chaînes rapportées
