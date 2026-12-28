@@ -10,8 +10,8 @@ consignée ; sinon elle est marquée `non consignée` — nous ne la devinons pa
 
 | SHA-256 (préfixe 12) | lettres | tirages | dates | valeur acceptée |
 |---|---:|---:|---|---|
+| `f9a6e204d79b…` | 93 | 4 | 2026-12-20, 2026-12-22, 2026-12-23, 2026-12-28 | 64.00 — 22/12, et 28/12 (repondu a la main : le tag v3 rend encore 34.00, limite declaree ; notre 34.00 refuse le 23/12 sur la meme chaine) |
 | `a9a9c55454b6…` | 90 | 3 | 2026-12-17, 2026-12-22, 2026-12-23 | 16.00 — 17/12, 22/12, 23/12 |
-| `f9a6e204d79b…` | 93 | 3 | 2026-12-20, 2026-12-22, 2026-12-23 | 64.00 — 22/12 (notre 34.00 refuse le 23/12 sur la meme chaine) |
 | `45093c6a79de…` | 186 | 3 | 2026-12-22, 2026-12-24, 2026-12-25 | 322.00 — 22/12, 24/12 et 25/12 (trois tirages) |
 | `b457b31dffbd…` | 99 | 2 | 2026-12-20, 2026-12-25 | non consignée |
 | `50624095287a…` | 103 | 2 | 2026-12-24, 2026-12-26 | 60.00 — 24/12 (deux comptes : `totoroquaestiones` et le notre) et 26/12 (deuxieme tirage ici ; repondu a la main : notre tag rend 32.00) |
@@ -39,7 +39,7 @@ consignée ; sinon elle est marquée `non consignée` — nous ne la devinons pa
 | `7ff05d5dc077…` | 124 | 1 | 2026-12-23 | 53.00 — 23/12 (et 4 tirages au total avec les trois d'explorii) |
 | `f68464a2a4bc…` | 140 | 1 | 2026-12-14 | non consignée |
 
-**Total : 37 tirages, 28 chaînes distinctes, 9 tirages en double.**
+**Total : 38 tirages, 28 chaînes distinctes, 10 tirages en double.**
 
 **Ce que la table ne dit pas.** Elle ne dit pas *qui* a produit le défi au-delà de ce compte, elle
 ne porte aucune valeur que nous n'ayons consignée, et elle n'inclut pas les chaînes rapportées
