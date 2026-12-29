@@ -43,6 +43,8 @@
 > publiée, DOI, commit signé) : [`docs/SCELLEMENT.md`](docs/SCELLEMENT.md:1).
 > **Clôture du pilote** (15 posts, 2026-12-10 → 2026-12-28 ; ce qui est établi, ce qui ne l'est pas,
 > ce qui reste ouvert) : [`docs/CLOTURE_PILOTE_SECOND_MAILLON.md`](docs/CLOTURE_PILOTE_SECOND_MAILLON.md:1).
+> **Rejouer la mesure** (le tape des 38 tirages servis, texte brut + valeur acceptée, et **le défi où
+> nous perdons**) : [`casse/README.md`](casse/README.md:1).
 >
 > **Traductions** : [`docs/i18n/`](docs/i18n/README.md:1) — quickstart anglais, glossaire, règles
 > de traduction (chiffres intacts, choix conservés).
