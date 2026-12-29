@@ -1,5 +1,8 @@
 # `[CASSE]` — f9a6e204d79b : 64.00 accepté, 34.00 rendu
 
+> **Ouverte le 2026-12-29 : [issue #8](https://github.com/gaillard111/mttv-flp-core/issues/8).**
+> Ce fichier est la copie versionnée de son corps.
+
 **Première issue du registre, ouverte par nous sur notre propre échec.** Elle suit le formulaire
 [`.github/ISSUE_TEMPLATE/casse.yml`](../.github/ISSUE_TEMPLATE/casse.yml:1) et sert d'exemple : une
 issue lisible en deux minutes, avec sa trace, ses empreintes, sa règle et son verdict.
