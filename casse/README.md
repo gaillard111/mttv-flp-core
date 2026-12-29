@@ -13,6 +13,7 @@ note de clôture du pilote ([`docs/CLOTURE_PILOTE_SECOND_MAILLON.md`](../docs/CL
 | [`lecteur_reduit.py`](lecteur_reduit.py:1) | le **lecteur** : normalisation, lexique, trois règles de lecture, jeu de lectures concurrentes. Deux modes, `v2` et `v3` |
 | [`rejouer.py`](rejouer.py:1) | le **banc** : quatre contrôles sur le tape, hors ligne, sans dépendance |
 | [`premiere_issue.md`](premiere_issue.md:1) | **l'exemple** : la première issue `[CASSE]`, ouverte par nous sur notre propre échec — elle suit le formulaire et se lit en deux minutes |
+| [`falsificateur_stutter02_run.py`](falsificateur_stutter02_run.py:1) | la **première exécution** du falsificateur, plus sa confrontation au tirage jumeau (`twenty two one`, famille additive) : le jeu de lectures passe de cinq à **deux** |
 
 ## Comment lire une ligne de `traces.jsonl`
 

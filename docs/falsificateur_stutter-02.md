@@ -70,6 +70,35 @@ nous détenons, et seul un tirage le tranchera.
 - **L'entrée elle-même n'a jamais été servie à ce compte** : il n'y a pas de tirage à ce jour, donc la
   prédiction est `jamais testée`, ce qui est un état publié et non un oubli.
 
+## Première exécution — 2026-12-29 (par nous)
+
+Le classifieur tourne, et il tourne comme la page le dit : `147` → *prédiction C1 CONFIRMÉE* ; `154`,
+`140`, `30`, `27` → *RÉFUTÉE* ; `999` → **réfutation de la liste elle-même**.
+
+**Ce qui a été apporté de neuf ce jour-là ne vient pas du classifieur mais du tape.** La prédiction
+porte sur un gabarit **produit** (`twenty two one` × 7). Le tape contient le **jumeau additif** de
+cette entrée : `7ff05d5dc077…`, **124 lettres**, servi quatre fois (dont le 2026-12-23 à ce compte),
+valeur acceptée **`53.00`** — et cette chaîne porte bien `twenty two one`.
+
+En transposant chaque lecture publiée à la famille additive (l'autre opérande vaut 32) :
+
+| lecture de `twenty two one` | ce qu'elle donne ici | verdict |
+|---|---|---|
+| milieu absorbé, **21** lu | 32 + 21 = **`53.00`** | **concorde** |
+| tens et `one` comptés tous deux (20 + 1) | 32 + 20 + 1 = **`53.00`** | **concorde** |
+| deux mots lus, **22** | 32 + 22 = `54.00` | **éliminée** |
+| tens seul, **20** | 32 + 20 = `52.00` | **éliminée** |
+
+**Ce que ça change** : le jumeau additif **tue deux des quatre lectures** — `22` et `20 seul` ne
+peuvent plus être la règle du vérificateur — et laisse **deux** survivantes, `21 lu` (notre prédiction)
+et `20 + 1`. La famille additive ne peut pas les séparer : `32 + 21` et `32 + 20 + 1` donnent le même
+nombre. **Seul un gabarit produit tranchera**, et il n'a jamais été servi à ce compte.
+
+**La limite reste donc où elle était** — `jamais testée` pour la prédiction `147` — mais le jeu de
+confusions n'est plus une liste de cinq : il est **réduit à deux**, par un tirage daté, et non par un
+raisonnement. C'est le premier rétrécissement obtenu depuis le 23 décembre, et il vient d'un tirage
+qui ne portait pas la question.
+
 ## Qui le fait tourner, où le résultat est consigné
 
 N'importe qui. Un résultat reçu — **y compris s'il contredit la prédiction** — est recopié dans
