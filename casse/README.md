@@ -16,6 +16,7 @@ note de clôture du pilote ([`docs/CLOTURE_PILOTE_SECOND_MAILLON.md`](../docs/CL
 | [`falsificateur_stutter02_run.py`](falsificateur_stutter02_run.py:1) | la **première exécution** du falsificateur, plus sa confrontation au tirage jumeau (`twenty two one`, famille additive) : le jeu de lectures passe de cinq à **deux** |
 | [`banc.py`](banc.py:1) | le **banc de relances** : la même trace, deux freins, les mêmes informations — barème figé avant l'exécution (voir plus bas) |
 | [`banc_trace_exemple.jsonl`](banc_trace_exemple.jsonl:1) | une **trace d'exemple** (28 pas : 4 `ok`, 8 `fail`, 6 `absent`, 4 `fail`, 6 `ok`) — le format que le banc attend |
+| [`banc_trace_absences.jsonl`](banc_trace_absences.jsonl:1) | la **seconde trace**, où l'ordre s'inverse : alternance `fail / ok / absent / fail` (28 pas) — c'est l'absence qui départage |
 | [`frein_exemple.py`](frein_exemple.py:1) | le **contrat du challenger** en vingt lignes : `frein(historique) -> "passe" | "bloque" | "suspend"` |
 
 ## Comment lire une ligne de `traces.jsonl`
@@ -103,8 +104,22 @@ SHA-256 de la trace : tentative ×1, passe sur panne ×20, intervention humaine 
 | `frein_exemple.py` (5 échecs, 2 succès pour rouvrir) | 8 | 0 | 2 | 0 | **8,0** |
 
 Sur cette trace-là, notre frein perd : il met huit pas à se fermer, et il reste fermé six pas
-après le retour du service (hystérésis). Le banc le dit, et il est publié tel quel. Ce que nous
-demandons est la trace où l'ordre s'inverse — ou la confirmation qu'il ne s'inverse nulle part.
+après le retour du service (hystérésis). Le banc le dit, et il est publié tel quel.
+
+**Et l'ordre s'inverse sur la seconde trace** (`banc_trace_absences.jsonl`, 28 pas :
+`ok ok` puis cinq fois `fail ok absent fail`, puis `ok`×6) :
+
+| Frein | tentatives | passe sur panne | blocage sur calme | interventions | coût |
+|---|---:|---:|---:|---:|---:|
+| B-gate | 18 | 8 | 8 | 1 | **188,0** |
+| compteur 3 échecs (défaut) | 28 | 10 | 0 | 0 | **228,0** |
+
+Ce qui départage les deux traces est le seul point que le texte revendique : **l'absence n'est pas
+un calme**. Le compteur rouvre sur le premier `ok` et repart dans le `fail` qui suit ; la membrane
+compte l'`absent` pour ce qu'il est — une non-mesure — et reste fermée.
+
+Les deux traces sont publiées : personne n'a à croire l'une plutôt que l'autre. Ce que nous
+demandons est la troisième — votre trace — ou la confirmation qu'aucune ne fait pencher l'autre sens.
 
 ## Répondre en une minute
 
