@@ -1,0 +1,113 @@
+name: "[CASSE] — trace rejouée ou comparaison de freins"
+description: >-
+  Un contre-exemple chiffré. Sans les champs ci-dessous, l'issue est fermée avec le lien vers ce
+  formulaire : ce dépôt ne discute pas une objection sans mesures.
+title: "[CASSE] "
+labels: ["casse"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ce que nous cherchons : une contradiction qui tienne. Pas un accord.**
+
+        Deux objets sont acceptés ici :
+
+        1. **une trace rejouée** — vous avez lu un défi, vous obtenez autre chose que nous, ou la
+           valeur acceptée contredit notre lecture ;
+        2. **une comparaison de freins** — la B-Gate contre votre meilleur compteur ou disjoncteur
+           simple, mêmes informations des deux côtés : faux passages, faux blocages, et **qui a dû
+           intervenir**.
+
+        Le tape à rejouer est dans [`casse/traces.jsonl`](../blob/main/casse/traces.jsonl) et le banc
+        dans [`casse/rejouer.py`](../blob/main/casse/rejouer.py). Deux commandes, aucune dépendance.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      description: Choisissez l'un des deux objets.
+      options:
+        - trace rejouée (contredit notre lecture ou la valeur acceptée)
+        - comparaison B-Gate / compteur ou disjoncteur simple
+    validations:
+      required: true
+
+  - type: textarea
+    id: trace
+    attributes:
+      label: La trace
+      description: >-
+        Le texte servi, tel quel, **ou** l'adresse d'un fichier rejouable, **ou** la commande qui le
+        reproduit. Pour une comparaison de freins : la série de signaux, ou le générateur et sa graine.
+      placeholder: |
+        (texte brut tel que servi)
+        — ou —
+        python rejouer.py traces.jsonl
+    validations:
+      required: true
+
+  - type: textarea
+    id: empreintes
+    attributes:
+      label: Empreintes des algorithmes
+      description: >-
+        SHA-256 des fichiers, et l'étiquette de version du système (nous utilisons `solver-<12
+        caractères>`). Pour la trace : l'empreinte de la chaîne normalisée si vous l'avez calculée.
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrique
+    attributes:
+      label: Métrique et coûts, écrits AVANT le run
+      description: >-
+        Une métrique primaire, et le prix relatif d'un faux passage contre un faux blocage. Pour une
+        trace : la règle de lecture que vous appliquez, énoncée avant de donner la valeur.
+    validations:
+      required: true
+
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Ce que chaque côté rend
+      description: >-
+        Les sorties brutes, pas les conclusions. Si vous obtenez la même valeur que nous, dites-le
+        aussi : c'est une reproduction, et ça nous intéresse autant.
+    validations:
+      required: true
+
+  - type: input
+    id: interventions
+    attributes:
+      label: Qui a dû intervenir, combien de fois, à quel prix
+      description: >-
+        Interventions humaines, secondes, jetons. C'est le seul chiffre qui départage deux freins
+        à résultat égal.
+      placeholder: "0 intervention · ou : 3 déblocages manuels, ~40 s chacun"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      description: Un mot, pas une prose.
+      options:
+        - mon_disjoncteur_mieux
+        - égalité
+        - bgate_mieux
+        - non_testé
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: regles
+    attributes:
+      label: Règles de l'issue
+      options:
+        - label: J'ai écrit la métrique et les coûts avant de regarder le résultat.
+          required: true
+        - label: Je fournis la trace ou la commande qui la reproduit, sans quoi rien n'est rejouable.
+          required: true
+        - label: Cette issue n'est pas un lien promotionnel ni une demande de partenariat.
+          required: true
