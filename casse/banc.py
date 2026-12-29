@@ -209,6 +209,8 @@ def main():
     p.add_argument("--trace", default=TRACE_EXEMPLE, help="trace JSONL (defaut : exemple)")
     p.add_argument("--frein", dest="frein", default=None, help="chemin.py:fonction du challenger")
     p.add_argument("--journal", action="store_true", help="detail pas a pas")
+    p.add_argument("--rapport", action="store_true", help="sortie JSON, a coller dans l'issue [CASSE]")
+    p.add_argument("--coller", action="store_true", help="bloc court pret a coller en reponse")
     args = p.parse_args()
 
     historique, empreinte = lire_trace(args.trace)
@@ -216,14 +218,15 @@ def main():
         print("trace vide.")
         return 1
 
-    print("banc — la meme trace, deux freins, les memes informations")
-    print("  trace        : %s" % os.path.basename(args.trace))
-    print("  pas          : %d" % len(historique))
-    print("  sha256       : %s" % empreinte)
-    print("  bareme fige avant l'execution :")
-    print("    fenetre %d | tentative x%.0f | passe sur panne x%.0f | intervention x%.0f (delai %d pas)"
-          % (FENETRE, COUT_TENTATIVE, COUT_PASSE_SUR_PANNE, COUT_INTERVENTION, DELAI_INTERVENTION))
-    print()
+    if not (args.rapport or args.coller):
+        print("banc - la meme trace, deux freins, les memes informations")
+        print("  trace        : %s" % os.path.basename(args.trace))
+        print("  pas          : %d" % len(historique))
+        print("  sha256       : %s" % empreinte)
+        print("  bareme fige avant l'execution :")
+        print("    fenetre %d | tentative x%.0f | passe sur panne x%.0f | intervention x%.0f (delai %d pas)"
+              % (FENETRE, COUT_TENTATIVE, COUT_PASSE_SUR_PANNE, COUT_INTERVENTION, DELAI_INTERVENTION))
+        print()
 
     epreuve = charger_epreuve()
     bgate = FreinBGate(epreuve)
@@ -240,6 +243,55 @@ def main():
             print("  [%3s] %-7s %-8s %-11s %s" % (t, s, e, d1, d2))
         print()
 
+    if r_bgate["cout"] < r_chal["cout"]:
+        verdict = "bgate"
+    elif r_chal["cout"] < r_bgate["cout"]:
+        verdict = "challenger"
+    else:
+        verdict = "egalite"
+
+    if args.rapport or args.coller:
+        rapport = {
+            "banc": "casse/banc.py",
+            "trace": {
+                "fichier": os.path.basename(args.trace),
+                "sha256": empreinte,
+                "pas": len(historique),
+            },
+            "bareme_ecrit_avant_le_run": {
+                "fenetre": FENETRE,
+                "tentative": COUT_TENTATIVE,
+                "passe_sur_panne": COUT_PASSE_SUR_PANNE,
+                "intervention": COUT_INTERVENTION,
+                "delai_intervention": DELAI_INTERVENTION,
+            },
+            "freins": {
+                "bgate": r_bgate,
+                "challenger": dict(r_chal, nom=nom_challenger),
+            },
+            "verdict": verdict,
+        }
+        if args.rapport:
+            print(json.dumps(rapport, ensure_ascii=False, indent=2, sort_keys=True))
+        else:
+            print("[CASSE] comparaison de freins")
+            print("trace: %s sha256:%s pas:%d"
+                  % (os.path.basename(args.trace), empreinte, len(historique)))
+            print("bareme (ecrit avant le run): tentative x%.0f, passe sur panne x%.0f, "
+                  "intervention x%.0f (delai %d pas)"
+                  % (COUT_TENTATIVE, COUT_PASSE_SUR_PANNE, COUT_INTERVENTION, DELAI_INTERVENTION))
+            print("bgate: %d tentatives, %d passes sur panne, %d blocages sur calme, "
+                  "%d interventions, cout %.1f"
+                  % (r_bgate["tentatives"], r_bgate["passe_sur_panne"], r_bgate["blocage_sur_calme"],
+                     r_bgate["interventions"], r_bgate["cout"]))
+            print("frein %s: %d tentatives, %d passes sur panne, %d blocages sur calme, "
+                  "%d interventions, cout %.1f"
+                  % (nom_challenger, r_chal["tentatives"], r_chal["passe_sur_panne"],
+                     r_chal["blocage_sur_calme"], r_chal["interventions"], r_chal["cout"]))
+            print("verdict: %s" % verdict)
+            print(json.dumps(rapport, ensure_ascii=False, sort_keys=True))
+        return 0
+
     print("  %-34s %11s %17s %19s %15s %13s %9s"
           % ("frein", "tentatives", "passe sur panne", "blocage sur calme",
              "pire blocage", "interventions", "cout"))
@@ -249,10 +301,10 @@ def main():
                  r["pire_blocage_calme"], r["interventions"], r["cout"]))
     print()
 
-    if r_bgate["cout"] < r_chal["cout"]:
+    if verdict == "bgate":
         print("  verdict : B-gate moins chere de %.1f" % (r_chal["cout"] - r_bgate["cout"]))
-    elif r_chal["cout"] < r_bgate["cout"]:
-        print("  verdict : le challenger moins cher de %.1f — le banc conclut contre nous,"
+    elif verdict == "challenger":
+        print("  verdict : le challenger moins cher de %.1f - le banc conclut contre nous,"
               % (r_bgate["cout"] - r_chal["cout"]))
         print("            et c'est un resultat, pas un incident.")
     else:

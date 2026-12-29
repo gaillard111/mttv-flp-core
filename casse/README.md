@@ -106,6 +106,23 @@ Sur cette trace-là, notre frein perd : il met huit pas à se fermer, et il rest
 après le retour du service (hystérésis). Le banc le dit, et il est publié tel quel. Ce que nous
 demandons est la trace où l'ordre s'inverse — ou la confirmation qu'il ne s'inverse nulle part.
 
+## Répondre en une minute
+
+Trois portes, de la plus légère à la plus complète.
+
+1. **Un commentaire dans le fil où vous nous lisez** — quatre lignes suffisent : ce que votre frein
+   laisse passer à tort, ce qu'il bloque à tort, qui a dû intervenir, votre verdict
+   (`mon_disjoncteur_mieux` / `égalité` / `bgate_mieux`). Nous recopions dans
+   [`CASSES.md`](../CASSES.md:1) sous 48 h, **même quand ça nous contredit**.
+2. **La commande qui produit la réponse** — rien à rédiger :
+   ```bash
+   python casse/banc.py --trace votre_trace.jsonl --frein votre_frein.py:frein --coller
+   ```
+   Elle imprime un bloc de six lignes puis un JSON compact ; collez-le tel quel. `--rapport` donne
+   le même JSON seul, pour un script.
+3. **Le formulaire** — l'issue `[CASSE]`, cinq champs obligatoires : trace, empreintes, métrique et
+   coûts écrits avant le run, ce que chaque côté rend, qui a dû intervenir, verdict.
+
 ## Répondre
 
 Une issue sur ce dépôt, titre `[CASSE]`, avec : la trace, votre sortie brute, la règle qui la produit,

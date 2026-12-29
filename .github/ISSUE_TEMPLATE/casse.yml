@@ -19,7 +19,9 @@ body:
            intervenir**.
 
         Le tape à rejouer est dans [`casse/traces.jsonl`](../blob/main/casse/traces.jsonl) et le banc
-        dans [`casse/rejouer.py`](../blob/main/casse/rejouer.py). Deux commandes, aucune dépendance.
+        dans [`casse/rejouer.py`](../blob/main/casse/rejouer.py). Pour une comparaison de freins :
+        [`casse/banc.py`](../blob/main/casse/banc.py) — `--trace`, `--frein chemin.py:fonction`, et
+        `--coller` qui produit le bloc de réponse à poster ici. Deux commandes, aucune dépendance.
 
   - type: dropdown
     id: type
