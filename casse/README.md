@@ -14,6 +14,9 @@ note de clôture du pilote ([`docs/CLOTURE_PILOTE_SECOND_MAILLON.md`](../docs/CL
 | [`rejouer.py`](rejouer.py:1) | le **banc** : quatre contrôles sur le tape, hors ligne, sans dépendance |
 | [`premiere_issue.md`](premiere_issue.md:1) | **l'exemple** : la première issue `[CASSE]`, ouverte par nous sur notre propre échec — elle suit le formulaire et se lit en deux minutes |
 | [`falsificateur_stutter02_run.py`](falsificateur_stutter02_run.py:1) | la **première exécution** du falsificateur, plus sa confrontation au tirage jumeau (`twenty two one`, famille additive) : le jeu de lectures passe de cinq à **deux** |
+| [`banc.py`](banc.py:1) | le **banc de relances** : la même trace, deux freins, les mêmes informations — barème figé avant l'exécution (voir plus bas) |
+| [`banc_trace_exemple.jsonl`](banc_trace_exemple.jsonl:1) | une **trace d'exemple** (28 pas : 4 `ok`, 8 `fail`, 6 `absent`, 4 `fail`, 6 `ok`) — le format que le banc attend |
+| [`frein_exemple.py`](frein_exemple.py:1) | le **contrat du challenger** en vingt lignes : `frein(historique) -> "passe" | "bloque" | "suspend"` |
 
 ## Comment lire une ligne de `traces.jsonl`
 
@@ -76,6 +79,32 @@ Sur les **18 tirages** du tape qui portent une valeur acceptée consignée, le l
 C'est la liste des lectures qui nous manquent, écrite par notre propre instrument. Un tiers qui en
 fournit une — ou qui montre que l'une des sept n'est pas une erreur de lecture mais une exception du
 vérificateur — a produit le contre-exemple que ce dossier attend.
+
+## Le banc de relances — la même trace, deux freins
+
+```bash
+python casse/banc.py                                        # trace d'exemple, compteur par défaut
+python casse/banc.py --trace votre_trace.jsonl              # votre trace
+python casse/banc.py --frein casse/frein_exemple.py:frein   # le frein que vous fournissez
+python casse/banc.py --journal                              # détail pas à pas
+```
+
+Ce qu'il fait : la même trace est servie aux deux freins, avec exactement la même information
+(l'historique jusqu'au pas courant). Barème **figé avant l'exécution** et imprimé, avec l'empreinte
+SHA-256 de la trace : tentative ×1, passe sur panne ×20, intervention humaine ×10 (au-delà de
+3 pas bloqués sur un service connu debout).
+
+**Résultat du 2026-12-29 sur la trace d'exemple** — et il conclut contre nous :
+
+| Frein | tentatives | passe sur panne | blocage sur calme | interventions | coût |
+|---|---:|---:|---:|---:|---:|
+| B-gate (`experiments/b_gate_mttv_flp_epreuve.py`) | 12 | 8 | 6 | 1 | **182,0** |
+| compteur 3 échecs (défaut) | 12 | 2 | 0 | 0 | **52,0** |
+| `frein_exemple.py` (5 échecs, 2 succès pour rouvrir) | 8 | 0 | 2 | 0 | **8,0** |
+
+Sur cette trace-là, notre frein perd : il met huit pas à se fermer, et il reste fermé six pas
+après le retour du service (hystérésis). Le banc le dit, et il est publié tel quel. Ce que nous
+demandons est la trace où l'ordre s'inverse — ou la confirmation qu'il ne s'inverse nulle part.
 
 ## Répondre
 
